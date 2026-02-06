@@ -1,0 +1,4 @@
+# file: /Users/aurelioferrara/Documents/GitHub/Thesis/src/srgssr_articles/auth.py
+# hypothesis_version: 6.151.5
+
+[0.0, 200, 400, 401, 3600, '?', 'Content-Type', 'access_token', 'client_credentials', 'client_id', 'client_secret', 'expires_in', 'grant_type']

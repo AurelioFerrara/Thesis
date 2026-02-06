@@ -1,0 +1,12 @@
+pyproject.toml
+src/srgssr_articles/__init__.py
+src/srgssr_articles/auth.py
+src/srgssr_articles/client.py
+src/srgssr_articles/settings.py
+src/thesis_srgssr_articles_tests.egg-info/PKG-INFO
+src/thesis_srgssr_articles_tests.egg-info/SOURCES.txt
+src/thesis_srgssr_articles_tests.egg-info/dependency_links.txt
+src/thesis_srgssr_articles_tests.egg-info/requires.txt
+src/thesis_srgssr_articles_tests.egg-info/top_level.txt
+tests/test_contract_openapi.py
+tests/test_smoke_articles.py

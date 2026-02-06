@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thesis-srgssr-articles-tests"
+version = "0.1.0"
+requires-python = ">=3.10"
+dependencies = [
+  "requests",
+  "pydantic",
+  "python-dotenv",
+  "pytest",
+  "schemathesis",
+  "hypothesis",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

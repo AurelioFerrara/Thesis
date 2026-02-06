@@ -1,0 +1,4 @@
+# file: /Users/aurelioferrara/Documents/GitHub/Thesis/src/srgssr_articles/auth.py
+# hypothesis_version: 6.151.5
+
+[3600, 'access_token', 'expires_in']
