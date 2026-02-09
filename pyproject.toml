@@ -20,3 +20,11 @@ package-dir = {"" = "src"}
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.pytest.ini_options]
+markers = [
+  "live: tests that call the real SRG SSR API",
+]
+
+[tool.hypothesis]
+max_examples = 5
