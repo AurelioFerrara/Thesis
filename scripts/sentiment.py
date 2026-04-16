@@ -1,22 +1,3 @@
-"""
-scripts/sentiment.py
---------------------
-Scores articles in articles_clean using a multilingual sentiment model.
-
-Default model: cardiffnlp/twitter-xlm-roberta-base-sentiment
-  - Labels: negative / neutral / positive
-  - Covers DE, FR, IT, EN, RM (+ many more)
-  - ~280MB download, runs CPU or GPU
-
-Writes to: articles_sentiment table in DuckDB
-
-Usage:
-    python scripts/sentiment.py
-    python scripts/sentiment.py --model cardiffnlp/twitter-xlm-roberta-base-sentiment
-    python scripts/sentiment.py --batch-size 64 --device cuda
-    python scripts/sentiment.py --resume  # skip already-scored
-"""
-
 import argparse
 import logging
 import sys

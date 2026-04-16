@@ -1,31 +1,3 @@
-"""
-scripts/aggregate.py
---------------------
-Joins articles_clean + articles_sentiment and produces monthly sentiment
-aggregates per publisher and combined across all publishers.
-
-Output columns:
-    year_month       -- YYYY-MM
-    publisher        -- SRF / RTS / RSI / ALL
-    article_count    -- number of scored articles in that month
-    avg_compound     -- mean of (score_pos - score_neg) per article
-    compound_stdev   -- standard deviation of compound scores
-    pct_positive     -- % articles with top label = positive
-    pct_neutral      -- % articles with top label = neutral
-    pct_negative     -- % articles with top label = negative
-    compound_zscore  -- avg_compound standardised within each publisher
-                        (zero mean, unit variance over 2013-2025)
-                        Use this column as input to your forecasting model.
-
-Output files:
-    data/output/monthly_sentiment.parquet
-    data/output/monthly_sentiment.csv
-
-Usage:
-    python scripts/aggregate.py
-    python scripts/aggregate.py --out-dir data/output
-"""
-
 import argparse
 import logging
 from pathlib import Path

@@ -1,26 +1,3 @@
-"""
-scripts/transform.py
---------------------
-Reads raw articles from DuckDB and produces a cleaned, filtered table
-ready for sentiment scoring.
-
-Filters applied:
-  1. Genre must match relevant categories (per publisher language)
-  2. content_text must have >= 200 words
-  3. release_date >= 2013-01-01 (common reliable coverage across all publishers)
-
-Adds:
-  - detected_lang     (from langdetect on title+lead)
-  - text_for_sentiment (title + lead + content intro)
-  - year_month        (YYYY-MM derived from release_date)
-  - word_count        (word count of content_text)
-
-Usage:
-    python scripts/transform.py
-    python scripts/transform.py --no-langdetect
-    python scripts/transform.py --start-date 2010-01-01
-"""
-
 import argparse
 import logging
 import re
@@ -44,10 +21,7 @@ log = logging.getLogger(__name__)
 
 DB_PATH = Path("data/raw/articles.duckdb")
 
-# ---------------------------------------------------------------------------
-# Genre filter terms per publisher language
-# Each term is checked as a case-insensitive substring of the genres field.
-# ---------------------------------------------------------------------------
+
 GENRE_TERMS = {
     "SRF": [                        # German
         "Wirtschaft", "News", "Nachrichten", "Schweiz", "Ausland",

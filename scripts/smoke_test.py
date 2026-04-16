@@ -1,16 +1,3 @@
-"""
-scripts/smoke_test.py
----------------------
-End-to-end pipeline test using only ~5 pages per publisher (~50 articles).
-Verifies: auth → crawl → DuckDB insert → transform → sentiment → aggregate.
-
-Run this BEFORE the full overnight crawl to catch issues early.
-
-Usage:
-    python scripts/smoke_test.py
-    python scripts/smoke_test.py --pages 3 --publishers SRF
-"""
-
 import argparse
 import sys
 import time

@@ -1,17 +1,3 @@
-"""
-scripts/plot_corpus_stats.py
-----------------------------
-Generates two line plots:
-  Top:    Yearly raw article counts per publisher (full archive, 2000-2025)
-  Bottom: Yearly filtered article counts per publisher (2013-2025)
-
-Output:
-    data/output/corpus_stats.png
-    data/output/corpus_stats.csv
-
-Usage:
-    python scripts/plot_corpus_stats.py
-"""
 
 from pathlib import Path
 import duckdb

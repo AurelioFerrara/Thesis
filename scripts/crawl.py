@@ -1,16 +1,3 @@
-"""
-scripts/crawl.py
-----------------
-Cursor-based crawler for SRG SSR Articles v2.
-Stores articles in DuckDB with deduplication.
-Supports resume via per-publisher checkpoint files.
-
-Usage:
-    python scripts/crawl.py --publishers SRF RTS RSI RTR --limit 10
-    python scripts/crawl.py --publishers SRF --resume
-    python scripts/crawl.py --publishers SWI --swi-en-only
-"""
-
 import argparse
 import json
 import logging
