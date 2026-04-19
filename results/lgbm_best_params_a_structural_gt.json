@@ -1,6 +1,6 @@
 {
-  "n_estimators": 485,
-  "learning_rate": 0.10603481963223622,
+  "n_estimators": 487,
+  "learning_rate": 0.08937649839320573,
   "max_depth": 3,
   "num_leaves": 8,
   "min_child_samples": 5

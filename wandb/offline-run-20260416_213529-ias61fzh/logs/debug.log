@@ -1,0 +1,7 @@
+2026-04-16 21:35:29,092 INFO    MainThread:9814 [wandb_init.py:setup_run_log_directory():721] Logging user logs to /Users/aurelioferrara/Documents/GitHub/Thesis/wandb/offline-run-20260416_213529-ias61fzh/logs/debug.log
+2026-04-16 21:35:29,092 INFO    MainThread:9814 [wandb_init.py:setup_run_log_directory():722] Logging internal logs to /Users/aurelioferrara/Documents/GitHub/Thesis/wandb/offline-run-20260416_213529-ias61fzh/logs/debug-internal.log
+2026-04-16 21:35:29,093 INFO    MainThread:9814 [wandb_init.py:init():848] calling init triggers
+2026-04-16 21:35:29,093 INFO    MainThread:9814 [wandb_init.py:init():853] wandb.init called with sweep_config: {}
+config: {'model': 'mlp', 'track': 'A', 'modality_set': 'structural', 'hidden_layer_sizes': (32, 16), 'alpha': 0.9845269887857943, 'solver': 'lbfgs', 'max_iter': 400, 'random_state': 42, '_wandb': {}}
+2026-04-16 21:35:29,093 INFO    MainThread:9814 [wandb_init.py:init():896] starting backend
+2026-04-16 21:35:29,093 INFO    MainThread:9814 [wandb_init.py:init():911] sending inform_init request
