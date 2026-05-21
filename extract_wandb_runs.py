@@ -64,9 +64,9 @@ RUN_SPECS = {
     },
     "tft": {
         "mode": "window",
-        "start": datetime(2026, 5, 1, 0, 0, tzinfo=LOCAL_TZ),
-        "end": datetime(2026, 5, 3, 0, 0, tzinfo=LOCAL_TZ),
-        "label": "TFT (May 1–2)",
+        "start": datetime(2026, 5, 14, 0, 0, tzinfo=LOCAL_TZ),
+        "end": datetime(2026, 5, 16, 0, 0, tzinfo=LOCAL_TZ),
+        "label": "TFT (May 14-15)",
     },
 }
 
