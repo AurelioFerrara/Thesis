@@ -13,3 +13,23 @@ env/
 
 # macOS
 .DS_Store
+
+# Data artifacts
+data/processed/folds.pkl
+*.duckdb
+
+# Training logs
+lightning_logs/
+wandb/
+
+#checkpoints
+results/lstm_checkpoints/
+results/mamba_checkpoints/
+results/tft_checkpoints/
+
+# SHAP partials / resumable intermediate files
+results/lstm_shap_partials/
+results/mamba_shap_partials/
+
+#wandb results
+results/wandb*

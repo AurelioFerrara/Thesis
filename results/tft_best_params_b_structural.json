@@ -1,10 +1,10 @@
 {
   "attention_head_size": 4,
   "batch_size": 32,
-  "max_epochs": 50,
-  "patience": 8,
-  "hidden_size": 16,
-  "hidden_continuous_size": 4,
-  "dropout": 0.07700861350647648,
-  "lr": 0.0027017837786614735
+  "max_epochs": 100,
+  "patience": 15,
+  "hidden_size": 32,
+  "hidden_continuous_size": 16,
+  "dropout": 0.2923842776969664,
+  "lr": 0.004194102784903049
 }
