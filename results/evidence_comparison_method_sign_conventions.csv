@@ -1,0 +1,4 @@
+method,metric,helpful_direction,meaning
+Ablation,delta_ase = ase_test - ase_base,negative,Training with the test modality set lowered held-out squared error relative to the baseline modality set.
+SHAP,share_total_abs_shap,not an accuracy sign; higher means more attribution,The trained model assigned a larger share of absolute attribution to the feature group; target error is not used directly.
+GPI,delta_ase_perturb = ase_perturbed - ase_intact,positive,"Corrupting the feature group worsened held-out squared error, indicating beneficial fitted-model reliance at inference time."

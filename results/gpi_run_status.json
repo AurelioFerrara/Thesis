@@ -1,0 +1,25 @@
+{
+  "status": "success",
+  "message": "GPI notebook completed successfully",
+  "updated_at_utc": "2026-05-23T10:52:12.701900+00:00",
+  "code_version": "gpi_tabular_lgbm_mlp_v3_failclosed_origin_seed_atomic_2026-05-22",
+  "strict_validation": true,
+  "outputs": {
+    "lgbm_csv": "/Users/aurelioferrara/Documents/GitHub/Thesis/results/gpi_lgbm_benchmark_only.csv",
+    "mlp_csv": "/Users/aurelioferrara/Documents/GitHub/Thesis/results/gpi_mlp_benchmark_only.csv",
+    "lgbm_failures": "/Users/aurelioferrara/Documents/GitHub/Thesis/results/gpi_lgbm_failures.json",
+    "mlp_failures": "/Users/aurelioferrara/Documents/GitHub/Thesis/results/gpi_mlp_failures.json"
+  },
+  "row_counts": {
+    "lgbm": 917700,
+    "mlp": 917700
+  },
+  "final_csv_hashes": {
+    "lgbm": "e292dd690b8843956520b02ce9fafd73d6617501812f3135cc0b2d839711b086",
+    "mlp": "7b2e71b995af184140f93f02382d7f401fe815a2aea20bd6c2b90b0b0b3500de"
+  },
+  "final_metadata": {
+    "lgbm": "/Users/aurelioferrara/Documents/GitHub/Thesis/results/gpi_lgbm_benchmark_only.metadata.json",
+    "mlp": "/Users/aurelioferrara/Documents/GitHub/Thesis/results/gpi_mlp_benchmark_only.metadata.json"
+  }
+}

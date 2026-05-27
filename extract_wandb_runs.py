@@ -46,9 +46,9 @@ def canonical_model_name(x):
 RUN_SPECS = {
     "mlp": {
         "mode": "window",
-        "start": datetime(2026, 4, 30, 15, 0, tzinfo=LOCAL_TZ),
+        "start": datetime(2026, 5, 21, 0, 0, tzinfo=LOCAL_TZ),
         "end": None,
-        "label": "MLP (Apr 30, >= 15:00)",
+        "label": "MLP (May 21)",
     },
     "lstm": {
         "mode": "window",
