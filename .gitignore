@@ -26,6 +26,8 @@ wandb/
 results/lstm_checkpoints/
 results/mamba_checkpoints/
 results/tft_checkpoints/
+results/lgbm_checkpoints/
+results/mlp_checkpoints/
 
 # SHAP partials / resumable intermediate files
 results/lstm_shap_partials/
@@ -33,3 +35,9 @@ results/mamba_shap_partials/
 
 #wandb results
 results/wandb*
+
+# Large benchmark CSVs
+results/gpi_*_benchmark_only.csv
+
+#gpi_partials
+results/gpi_*_partials
