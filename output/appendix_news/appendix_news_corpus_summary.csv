@@ -1,0 +1,5 @@
+step,description,article_count,share_of_window_raw
+Raw SRG SSR corpus,All article records available in the DuckDB article table,846963,
+Raw corpus in sentiment window,Raw articles with release date from 2013-01-01 to 2025-12-31,760683,100.0
+Filtered sentiment corpus,"Articles retained after publisher-specific genre filtering, keyword filtering, and the minimum word-count filter",208589,27.421277983075736
+Scored sentiment corpus,Filtered articles with available model sentiment scores,208589,27.421277983075736

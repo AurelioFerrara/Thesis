@@ -1,0 +1,20 @@
+\begin{table}[H]
+\caption{News Corpus Size Before and After Filtering}
+\label{tab:app_news_corpus_counts}
+\small
+\begin{tabular}{p{0.27\textwidth}p{0.48\textwidth}rr}
+\hline
+\textbf{Corpus stage} & \textbf{Definition} & \textbf{Articles} & \textbf{Share} \\
+\hline
+Raw SRG SSR corpus & All article records available in the DuckDB article table & 846,963 & -- \\
+Raw corpus in sentiment window & Raw articles with release date from 2013-01-01 to 2025-12-31 & 760,683 & 100.0\% \\
+Filtered sentiment corpus & Articles retained after publisher-specific genre filtering, keyword filtering, and the minimum word-count filter & 208,589 & 27.4\% \\
+Scored sentiment corpus & Filtered articles with available model sentiment scores & 208,589 & 27.4\% \\
+\hline
+\end{tabular}
+\vspace{2pt}
+\begin{minipage}{\textwidth}
+\footnotesize
+\textit{Notes.} The raw corpus is counted from the full article table. The sentiment-window raw corpus restricts the count to articles released between 2013 and 2025. The filtered sentiment corpus contains articles retained after hard-news genre filtering, keyword filtering, and the minimum word-count filter. The scored corpus contains filtered articles with available sentiment-model outputs.
+\end{minipage}
+\end{table}
