@@ -1,0 +1,60 @@
+# Best-effort dependency specification for thesis reproduction.
+# Exact versions were not pinned in the original repository.
+# You may need to adjust versions, especially for torch, lightning, and pytorch-forecasting.
+
+# Local package
+-e .
+
+# API client and crawling
+requests
+pydantic
+python-dotenv
+duckdb
+tenacity
+
+# Core data/science
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+joblib
+PyYAML
+pyarrow
+python-dateutil
+tqdm
+
+# Modeling/deep learning
+torch
+lightgbm
+optuna
+shap
+pytorch-forecasting
+lightning
+torchmetrics
+wandb
+
+# NLP/news/sentiment
+transformers
+sentence-transformers
+sentencepiece
+langdetect
+urllib3
+
+# Google Trends / external data
+pytrends
+pyaxis
+
+# Notebooks/visualization
+matplotlib
+seaborn
+openpyxl
+xlrd
+jupyter
+ipykernel
+ipython
+
+# Testing
+pytest
+schemathesis
+hypothesis
