@@ -25,6 +25,12 @@ mlp,B,structural_gt,432,72,1,6,432,0,72,True
 mlp,B,structural_news,432,72,1,6,432,0,72,True
 sarima,A,baseline,726,121,1,6,726,0,121,True
 sarima,B,baseline,432,72,1,6,432,0,72,True
+sarimax,A,structural,726,121,1,6,726,0,121,True
+sarimax,A,structural_gt,726,121,1,6,726,0,121,True
+sarimax,B,full_multimodal,432,72,1,6,432,0,72,True
+sarimax,B,structural,432,72,1,6,432,0,72,True
+sarimax,B,structural_gt,432,72,1,6,432,0,72,True
+sarimax,B,structural_news,432,72,1,6,432,0,72,True
 seasonal_naive,A,baseline,726,121,1,6,726,0,121,True
 seasonal_naive,B,baseline,432,72,1,6,432,0,72,True
 tft,A,structural,2178,121,3,6,2178,0,121,True

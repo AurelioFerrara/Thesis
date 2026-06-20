@@ -327,7 +327,7 @@ per the constraint of this README.
 13. **Figure generation**
     - `appendix_tables_EDA.ipynb` → Figure 1.
     - `thesis_figures_rq2_rq3.ipynb` → Figures 3–6.
-    - `analysis_modality_ablation.ipynb` (data) + `training_log_analysis.ipynb` (plot) → Figure 2.
+    - `analysis_modality_ablation.ipynb` → Figure 2, including `fig_structural_mase_track_comparison_common_time_ci.png`.
     - `compare_shap_ablation_gpi.ipynb` → Figure 7, 13, 14.
     - `news_sentiment_appendix.ipynb` → Figure 8.
     - `training_log_analysis.ipynb` → Figure 11 (MLP only).
@@ -350,7 +350,7 @@ canonical for its own model subset.
 | Table 1 | Dataset overview | *Not reproducible from repository as-is* | — | — | — | Manual | No script assembles this exact table; appears hand-authored in LaTeX from the per-modality processing notebooks (§3, §5). |
 | Figure 1 | Monthly time series overview | `appendix_tables_EDA.ipynb` | Run all cells from repo root | the 6 tracked modality CSVs (§5) | `results/figures/fig1_time_series_raw_units.png` | Automatic | |
 | Table 2 | MASE by track/modality/model | `models_pairwise_significance.ipynb` | Run all cells from repo root | per-model `results/*_results*.csv` | `results/table2_significance/table2_reproduction_check.csv` | Automatic | Verified against thesis values, e.g. LGBM Track A MASE 1.6530 ≈ reported 1.653. |
-| Figure 2 | Structural-only mean MASE, Track A/B/common-time | `analysis_modality_ablation.ipynb` + `training_log_analysis.ipynb` | Run both, in that order, from repo root | `results/benchmark_error_metrics_by_model_track_modality*.csv` | `results/figure2_structural_mase_track_comparison_ci.csv`; `results/figures/fig_structural_mase_track_comparison_common_time_ci.png` | Automatic | |
+| Figure 2 | Structural-only mean MASE, Track A/B/common-time | `analysis_modality_ablation.ipynb` | Run all cells from repo root | `results/benchmark_error_metrics_by_model_track_modality*.csv` | `results/figure2_structural_mase_track_comparison_ci.csv`; `results/figures/fig_structural_mase_track_comparison_common_time_ci.png` | Automatic | The similarly named non-`_ci` figure is generated in `training_log_analysis.ipynb`; this `_ci` figure is generated in `analysis_modality_ablation.ipynb`. |
 | Figure 3 | SHAP group shares, Track A | `thesis_figures_rq2_rq3.ipynb` | Run all cells from repo root | `results/shap_model_group_share_wide.csv` | `results/figures/fig_shap_group_share_track_a.png` | Automatic | |
 | Figure 4 | SHAP group shares, Track B | `thesis_figures_rq2_rq3.ipynb` | Run all cells from repo root | `results/shap_model_group_share_wide.csv` | `results/figures/fig_shap_group_share_track_b.png` | Automatic | |
 | Figure 5 | Modality ablation, Track A | `thesis_figures_rq2_rq3.ipynb` | Run all cells from repo root | `results/modality_ablation_summary_inference.csv` | `results/figures/fig_modality_forest_track_a.png` | Automatic | |
