@@ -304,7 +304,7 @@ Together these create:
 | Table 1 — Dataset overview | data-source files, modality notebooks, `pipeline_master_models.ipynb` | Manual from available evidence |
 | Figure 1 — Monthly time series overview | `appendix_tables_EDA.ipynb` | Automatic |
 | Table 2 — MASE by track/modality/model | `models_pairwise_significance.ipynb` | Automatic |
-| Figure 2 — Structural-only MASE, Track A/B/common-time | `analysis_modality_ablation.ipynb` | Automatic; the similarly named non-`_ci` figure is generated in `training_log_analysis.ipynb` |
+| Figure 2 — Structural-only MASE, Track A/B/common-time | `analysis_modality_ablation.ipynb` | Automatic |
 | Figure 3/4 — SHAP group shares, Track A/B | `thesis_figures_rq2_rq3.ipynb` | Automatic |
 | Figure 5/6 — Modality ablation, Track A/B | `thesis_figures_rq2_rq3.ipynb` | Automatic |
 | Table 3 — Aggregate GPI by feature group | `GPI_summary.ipynb` | Automatic (needs step 9 run locally first) |

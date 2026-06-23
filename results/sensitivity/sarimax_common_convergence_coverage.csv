@@ -1,0 +1,7 @@
+track,model,comparison,base_modality,test_modality,base_converged_origins,test_converged_origins,common_converged_origins,paired_horizon_rows
+A,sarimax,GT vs structural,structural,structural_gt,121,121,121,726
+B,sarimax,GT vs structural,structural,structural_gt,64,65,62,372
+B,sarimax,news vs structural,structural,structural_news,64,63,63,378
+B,sarimax,full vs structural,structural,full_multimodal,64,63,62,372
+B,sarimax,news incremental given GT,structural_gt,full_multimodal,65,63,60,360
+B,sarimax,GT incremental given news,structural_news,full_multimodal,63,63,61,366
