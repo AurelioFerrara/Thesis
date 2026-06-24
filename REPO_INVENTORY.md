@@ -1,42 +1,15 @@
 # Repository Inventory
 
-This file is the evidence base for `README.md`. It was produced by inspecting the
-working tree, `git log`, and the thesis PDF directly (no claim in `README.md` goes
+This file is the evidence base for `README_v2.md`. It was produced by inspecting the
+working tree, `git log`, and the thesis PDF directly (no claim in `README_v2.md` goes
 beyond what is recorded here). All paths are relative to the repository root unless
 stated otherwise. Repository root: `/Users/aurelioferrara/Documents/GitHub/Thesis`.
 
-Generated: 2026-06-16. Git branch at time of inventory: `CLEANUP_2`. Latest commit:
-`40b546b cleanup`.
+Generated: 2026-06-24. Git branch: `main`. Latest commit: `c80314e`.
 
 ---
 
-## 1. Thesis document
-
-- **Path found**: `Master Thesis Draft June - Aurelio Ferrrara.pdf` (repository root).
-  Present in the local working tree; **not tracked by git** (confirmed: `git ls-files`
-  lists no `.pdf` file). Not guaranteed to be present after a fresh clone unless it
-  is added to version control.
-- **Not** under a `thesis/` subdirectory — no such directory exists in the repository.
-  Any reference to a `thesis/` folder in instructions for this task does not match the
-  actual repository and is corrected in the README.
-- 32 pages. Title: *Interpretable Multimodal Forecasting Under Data Scarcity. Evidence
-  from Swiss Retail Demand*. Author: Aurelio Ferrara (16253124). Supervisor: Satchit
-  Chatterji (UvA), email `s.chatterji@uva.nl`. Program: Master Information Studies,
-  Data Science, Faculty of Science, University of Amsterdam. Submitted on 15.06.2026.
-- GitHub repository URL stated on page 2 of the thesis: `https://github.com/AurelioFerrara/Thesis`.
-  This matches the actual `git remote -v` origin (`https://github.com/AurelioFerrara/Thesis.git`).
-- Confirmed read in full (text extracted with `pdftotext -layout`, 1863 lines, all
-  sections and all appendix tables/figures reviewed).
-- The PDF's Abstract section (page 1) contains placeholder Latin filler text ("Lorem
-  ipsum...") — this is a draft artifact of the source document, not something to
-  reproduce or quote in the README.
-- The thesis explicitly states (page 11/Acknowledgements footnote): "Generative AI
-  tools, specifically Claude and ChatGPT, were used during the writing of this thesis
-  for code generation, proofreading, and LaTeX formatting."
-
----
-
-## 2. Full directory tree (depth ≥ 3, git-tracked files; gitignored bulk-data
+## 1. Full directory tree (depth ≥ 3, git-tracked files; gitignored bulk-data
    directories noted separately below)
 
 ```
@@ -94,7 +67,6 @@ Generated: 2026-06-16. Git branch at time of inventory: `CLEANUP_2`. Latest comm
 │   ├── sentiment_local.ipynb
 │   ├── unemployment_rate.ipynb
 │   └── unemployment_total_monthly.csv
-├── extract_wandb_runs.py
 ├── gpi_sequence_lstm_mamba.ipynb
 ├── gpi_tabular_lgbm_mlp.ipynb
 ├── gpi_tft.ipynb
@@ -105,13 +77,14 @@ Generated: 2026-06-16. Git branch at time of inventory: `CLEANUP_2`. Latest comm
 ├── models_pairwise_significance.ipynb
 ├── news_sentiment_appendix.ipynb
 ├── openapi/srgssr-articles-v2.yaml
-├── output/appendix_news/                    (Table 8 and Figure 8 generated artifacts)
+├── output/appendix_news/                    (Table 7 and Figure 8 generated artifacts)
 ├── pipeline_master_models.ipynb
 ├── environment.yml                          (best-effort conda/mamba environment spec)
 ├── pyproject.toml
 ├── pytest.ini
 ├── requirements.txt                         (best-effort pip environment spec)
-├── results/                                  (~13 GB on disk incl. gitignored checkpoints; see §6)
+├── results/                                  (~13 GB on disk incl. gitignored checkpoints; see §3)
+├── sarimax.ipynb
 ├── scripts/
 │   ├── crawl.py
 │   └── transform_april.py
@@ -129,8 +102,7 @@ Generated: 2026-06-16. Git branch at time of inventory: `CLEANUP_2`. Latest comm
 ├── training_log_analysis.ipynb
 ├── tuning.ipynb
 ├── wandb/                                   (gitignored, present locally, ~1.8 GB; offline W&B run logs)
-├── Master Thesis Draft June - Aurelio Ferrrara.pdf
-└── README.md
+└── README_v2.md
 ```
 
 Not present anywhere in the repository (tracked or untracked): `Makefile`, `dvc.yaml`,
@@ -139,7 +111,7 @@ at the repository root, `.python-version`.
 
 ---
 
-## 3. Scripts, notebooks, and configs — one-line descriptions (from headers/contents, not filenames)
+## 2. Scripts, notebooks, and configs — one-line descriptions (from headers/contents, not filenames)
 
 | File | Type | Description (derived from code, not guessed) |
 |---|---|---|
@@ -162,6 +134,7 @@ at the repository root, `.python-version`.
 | `tuning.ipynb` | notebook | Optuna (TPE sampler, seed 42) hyperparameter search for LightGBM, MLP, LSTM, and Mamba-inspired models on the reserved tuning folds (18 Track A / 19 Track B, loaded from `tuning_fold_reservation.json`); writes `*_best_params_{track}_{modality_set}.json` files to `results/`. |
 | `tft_tuning.ipynb` | notebook | Optuna hyperparameter search specifically for the TFT model; writes `tft_best_params_*.json` and `tft_tuning_summary.csv` / `tft_tuning_trials_*.csv`. |
 | `models.ipynb` | notebook | Trains/evaluates Seasonal Naïve, SARIMA, LightGBM, and MLP across both tracks and all modality sets; computes SHAP for LightGBM (`shap.TreeExplainer`) and MLP (`shap.KernelExplainer`) inline; writes `naive_results_track_{a,b}.csv`, `sarima_results.csv`, `lgbm_results*.csv`, `mlp_results*.csv`, `lgbm_shap*.csv`, `mlp_shap*.csv`, `benchmark_summary_tabular.csv`. |
+| `sarimax.ipynb` | notebook | Trains/evaluates SARIMAX models across both tracks and all modality sets using a grid of (p,d,q)×(P,D,Q,s) orders with modality-set-specific exogenous regressors; assembles a cross-model benchmark tabular summary (`benchmark_summary_tabular_V2.csv`); writes `sarimax_results.csv`, `sarimax_selected_orders.csv`, `sarimax_order_audit.csv` (→ Table 14), and `results/sensitivity/sarimax_common_convergence_{origin_deltas,coverage,inference_raw,sensitivity_report}.csv`. |
 | `lstm.ipynb` | notebook | Trains/evaluates the LSTM sequence model (`LSTMWithFutureKnown`) across tracks/modality sets with fixed seeds; writes `lstm_results*.csv`, `lstm_summary*.csv`, `lstm_per_horizon*.csv`, `lstm_run_diagnostics.csv`. Logs to W&B in offline mode. |
 | `mamba.ipynb` | notebook | Trains/evaluates the Mamba-inspired gated sequence model analogously to `lstm.ipynb`. |
 | `tft.ipynb` | notebook | Trains/evaluates the Temporal Fusion Transformer via `pytorch_forecasting`; writes `tft_results*.csv`, `tft_summary*.csv`, `tft_interpretability*.csv`, `tft_attention.csv`, `tft_checkpoint_manifest.csv`. Contains a `FORCE_TFT_CHECKPOINT_RERUN` flag for regenerating permanent checkpoints. |
@@ -172,19 +145,18 @@ at the repository root, `.python-version`.
 | `gpi_sequence_lstm_mamba.ipynb` | notebook | GPI for LSTM and Mamba-inspired sequence models, analogous perturbation design; writes `gpi_lstm_target_rescaled_benchmark_only.csv`, `gpi_mamba_target_rescaled_benchmark_only.csv` (both **not tracked**, same gitignore pattern). |
 | `gpi_tft.ipynb` | notebook | GPI for TFT, reconstructing the TFT dataset/checkpoint loading logic; writes `gpi_tft_benchmark_only.csv` (**not tracked**, same gitignore pattern). |
 | `GPI_summary.ipynb` | notebook | Aggregates all per-model GPI CSVs with Wilcoxon/sign tests and Benjamini–Hochberg adjustment; writes `gpi_group_contribution_{summary,inference,by_horizon}.csv`, `gpi_model_family_summary.csv`, `shap_gpi_joined_group_summary.csv`. |
-| `analysis_modality_ablation.ipynb` | notebook | Computes paired ΔASE between modality-set configurations with percentile bootstrap CIs, Wilcoxon/sign tests, and Benjamini–Hochberg adjustment; also computes the overall/common-time benchmark error-metric tables and the common-time Track A vs Track B paired inference. Writes `benchmark_error_metrics_*.csv`, `modality_ablation_*.csv`, `results/common_time_inference/*.csv`, `figure2_structural_mase_track_comparison_ci.csv`, `figure_structural_mase_track_comparison_common_time_ci.csv`. |
+| `analysis_modality_ablation.ipynb` | notebook | Computes paired ΔASE between modality-set configurations with percentile bootstrap CIs, Wilcoxon/sign tests, and Benjamini–Hochberg adjustment; also computes the overall/common-time benchmark error-metric tables and the common-time Track A vs Track B paired inference. Writes `benchmark_error_metrics_*.csv`, `modality_ablation_*.csv`, `results/common_time_inference/*.csv`, `figure_structural_mase_track_comparison_common_time_ci.csv`, and `results/figures/fig_structural_mase_track_comparison_common_time_ci.png` (Figure 2). |
 | `models_pairwise_significance.ipynb` | notebook | Cross-model fold-level MASE reconciliation and pairwise significance testing (baselines vs. learned models) under Benjamini–Hochberg adjustment; writes `results/table2_significance/{table2_fold_level_mase,table2_reproduction_check,table2_pairwise_wilcoxon_sign_tests,appendix_table2_pairwise_tests}.csv`. |
 | `compare_shap_ablation_gpi.ipynb` | notebook | Joins ablation, SHAP, and GPI evidence into combined tables/figures; writes `results/evidence_comparison_*.csv` and `results/figures/evidence_comparison/*.png`. |
 | `appendix_tables_EDA.ipynb` | notebook | Builds the Appendix A.3 descriptive/stationarity/correlation tables and Figure 1; writes `appendix_outputs_csv/A1_*.csv` … `A33_*.csv` and `results/figures/fig1_time_series_raw_units.png`. |
-| `news_sentiment_appendix.ipynb` | notebook | Builds the Appendix A.2 news-corpus tables and Figure 8 from `data/raw/articles.duckdb` over 2013–2025; writes `output/appendix_news/appendix_news_corpus_summary*.csv`, `appendix_news_monthly_counts_sentiment.csv/.tex`, and `fig_news_monthly_counts_sentiment_by_publisher*.png/.pdf`. |
+| `news_sentiment_appendix.ipynb` | notebook | Builds the Appendix A.2 news-corpus tables and Figure 8 from `data/raw/articles.duckdb` over 2013–2025; writes `output/appendix_news/appendix_news_corpus_summary*.csv`, `appendix_news_monthly_counts_sentiment.csv/.tex`, and `fig_news_monthly_counts_sentiment_by_publisher_strong.png/.pdf`. |
 | `thesis_figures_rq2_rq3.ipynb` | notebook | Generates the RQ2/RQ3 main-text figures (modality-ablation forest plots, SHAP group-share stacked bars, SHAP external-share, SHAP stability forest, SHAP sign-agreement) into `results/figures/`. |
-| `training_log_analysis.ipynb` | notebook | Parses offline W&B run directories under `wandb/` into a canonical model/run table, and generates the Figure 2 structural-MASE Track A/B common-time comparison figure and the MLP convergence diagnostics (Figure 11: `fig_mlp_iterations_to_convergence`, `fig_mlp_final_train_mse`). Does **not** contain generators for the LSTM/Mamba-inspired/TFT loss-curve or early-stopping figures (see §7, gap). |
-| `extract_wandb_runs.py` | script | Standalone script version of the W&B run-extraction logic in `training_log_analysis.ipynb` (same `MODEL_ALIASES` table). Overlaps with the notebook's first cell; it is unclear which is the canonical/maintained version (see §7). |
+| `training_log_analysis.ipynb` | notebook | Two-cell notebook. **Cell 1**: parses offline W&B run directories under `wandb/` (gitignored, 1.8 GB) and writes `results/mlp_wandb_summary.csv` and `results/wandb_{lstm,mamba,tft}_epoch_rows.csv` (all four now tracked; the epoch-rows files are un-ignored via explicit `!` negation rules in `.gitignore` added after the `results/wandb*` block pattern; 17–18 MB each). **Cell 2**: reads those CSVs and the benchmark-metric CSVs, then generates all four model-group training-diagnostic figure sets — Figure 9 (LSTM: `fig_lstm_loss_curves`, `fig_lstm_epochs_to_earlystop`), Figure 10 (Mamba: `fig_mamba_loss_curves`, `fig_mamba_epochs_to_earlystop`), Figure 11 (MLP: `fig_mlp_iterations_to_convergence`, `fig_mlp_final_train_mse`), Figure 12 (TFT: `fig_tft_loss_curves`, `fig_tft_epochs_to_earlystop`) — plus a non-CI structural-MASE variant (`fig_structural_mase_track_comparison_common_time.png`, distinct from thesis Figure 2) and several benchmark-metric summary figures. When an epoch-rows CSV is absent, cell 2 writes an honest "no data" placeholder rather than fabricating curves. All four figure groups are fully reproducible from a fresh clone (all intermediate CSVs are tracked). Cell 1 only needs to be re-run to refresh the extracted data after a new training run. |
 | `tft_tuning.ipynb` vs `tuning.ipynb` | — | Two separate tuning notebooks: `tuning.ipynb` covers LightGBM/MLP/LSTM/Mamba-inspired; `tft_tuning.ipynb` covers TFT only. Not duplicates — each is canonical for its own model subset. |
 
 ---
 
-## 4. Datasets — presence and rough size
+## 3. Datasets — presence and rough size
 
 | Path | Role | Present in working tree? | Tracked by git? | Size |
 |---|---|---|---|---|
@@ -215,7 +187,8 @@ at the repository root, `.python-version`.
 | `results/figures/**` | Generated figures (PNG/PDF) | Yes | Yes | small each |
 | `results/{lgbm,lstm,mamba,mlp,tft}_checkpoints/` | Saved model checkpoints used by SHAP/GPI notebooks | Yes (local only) | **No** (gitignored) | not measured (excluded from inventory walk) |
 | `results/gpi_*_partials/`, `results/lstm_shap_partials/`, `results/mamba_shap_partials/` | Resumable intermediate partial files | Local only, intermittently present | **No** (gitignored) | n/a |
-| `results/wandb*` | W&B-derived result snapshots | — | **No** (gitignored) | n/a |
+| `results/wandb_{lstm,mamba,tft}_epoch_rows.csv` | Intermediate W&B epoch-loss rows extracted by `training_log_analysis.ipynb` cell 1; consumed by cell 2 to generate Figures 9, 10, 12 | Yes | **Yes** (un-ignored via `!` negation rules in `.gitignore` after the `results/wandb*` block pattern) | 17–18 MB each |
+| `results/mlp_wandb_summary.csv` | Intermediate MLP per-run convergence summary extracted by `training_log_analysis.ipynb` cell 1; consumed by cell 2 to generate Figure 11 | Yes | **Yes** (not matched by `results/wandb*` because the filename starts with `mlp_`) | 380 KB |
 | `wandb/` | Offline W&B run logs (multiple `offline-run-*` dirs) | Yes (local only) | **No** (gitignored) | 1.8 GB |
 | `lightning_logs/` | PyTorch Lightning per-run logs (`version_*`) | Yes (local only) | **No** (gitignored) | 2.4 GB |
 | `.env` | SRG SSR API credentials (`SRGSSR_BASE_URL`, `SRGSSR_OAUTH_TOKEN_URL`, `SRGSSR_OAUTH_CLIENT_ID`, `SRGSSR_OAUTH_CLIENT_SECRET`, `SRGSSR_ARTICLES_API_KEY`) | Yes (local only) | **No** (gitignored) | n/a |
@@ -232,9 +205,9 @@ above). The aggregate GPI summaries derived from them — `results/gpi_group_con
 
 ---
 
-## 5. Output directories referenced by code
+## 4. Output directories referenced by code
 
-- `results/` — all model results, SHAP, GPI, ablation, significance, and figure outputs (see §4, §6).
+- `results/` — all model results, SHAP, GPI, ablation, significance, and figure outputs (see §3).
 - `results/figures/` — all main-text figures and per-model training-diagnostic figures.
 - `results/figures/evidence_comparison/` — SHAP/GPI/ablation comparison heatmaps and scatter plots.
 - `results/table2_significance/` — Table 2 reproduction check and pairwise significance tests.
@@ -249,7 +222,7 @@ above). The aggregate GPI summaries derived from them — `results/gpi_group_con
 
 ---
 
-## 6. Environment specification
+## 5. Environment specification
 
 - The repository now includes best-effort environment specifications:
   - `requirements.txt`
@@ -275,7 +248,7 @@ above). The aggregate GPI summaries derived from them — `results/gpi_group_con
 
 ---
 
-## 7. Tests
+## 6. Tests
 
 - A lightweight pytest suite is present under `tests/` for the SRG SSR API-client
   package. Normal tests are offline and pass with `pytest -q`. Live API tests are
@@ -295,14 +268,14 @@ above). The aggregate GPI summaries derived from them — `results/gpi_group_con
 
 ---
 
-## 8. W&B / Optuna / Hydra / MLflow artifacts
+## 7. W&B / Optuna / Hydra / MLflow artifacts
 
 - **Weights & Biases**: `wandb/` directory present locally (gitignored), containing
   multiple `offline-run-<timestamp>-<id>/` directories (run logs from `WANDB_MODE=offline`,
   set in `lstm.ipynb`, `mamba.ipynb`, `tft.ipynb`, `tft_tuning.ipynb`, `gpi_tft.ipynb`).
   No online W&B project/entity configuration found in the repository (no `wandb login`
   artifacts, no `WANDB_PROJECT`/`WANDB_ENTITY` declared in tracked files).
-  `extract_wandb_runs.py` and `training_log_analysis.ipynb` both parse this directory.
+  `training_log_analysis.ipynb` (cell 1) parses this directory.
 - **Optuna**: used inline in `tuning.ipynb` and `tft_tuning.ipynb` (`import optuna`,
   TPE sampler, `optuna.logging.set_verbosity(optuna.logging.WARNING)`). No separate
   Optuna storage/db file or `optuna-dashboard` config found; studies appear to be
@@ -317,72 +290,69 @@ above). The aggregate GPI summaries derived from them — `results/gpi_group_con
 
 ---
 
-## 9. Tables and Figures — generator map
+## 8. Tables and Figures — generator map
 
-See `README.md` §7 for the full table. Summary of method used: grep across all
+See `README_v2.md` §7 for the full table. Summary of method used: grep across all
 notebook `source` cells for the literal output filenames, cross-checked against
 `results/`, `appendix_outputs_csv/`, and `output/appendix_news/` directory listings,
 and against descriptive text inside the notebooks (markdown cells, comments,
 docstrings). Every "FOUND" entry below was confirmed by locating the exact `to_csv`/
-`savefig` call (or, for hand-authored LaTeX content, by confirming no such call
-exists anywhere in the tracked tree).
+`savefig` call (or, for hand-authored content, by confirming no such call exists
+anywhere in the tracked tree). Table and figure numbers are verified against the
+final thesis PDF.
 
 | Item | Status | Generator | Output |
 |---|---|---|---|
-| Table 1 (Dataset overview) | NOT FOUND (no generator script) | — | Appears to be hand-authored in LaTeX from the underlying per-modality processing notebooks (§1, §3); no script produces this exact table as a CSV/TeX artifact. |
-| Figure 1 (Monthly time series overview) | FOUND | `appendix_tables_EDA.ipynb` | `results/figures/fig1_time_series_raw_units.png` |
-| Table 2 (MASE by track/modality/model) | FOUND | `models_pairwise_significance.ipynb` | `results/table2_significance/table2_reproduction_check.csv` (values cross-checked against the thesis: e.g. LGBM Track A MASE 1.6529… ≈ 1.653) |
-| Figure 2 (Structural-only mean MASE, Track A/B/common-time) | FOUND | `analysis_modality_ablation.ipynb` (data) + `training_log_analysis.ipynb` (plot) | `results/figure2_structural_mase_track_comparison_ci.csv`; `results/figures/fig_structural_mase_track_comparison_common_time_ci.png` |
-| Figure 3 (SHAP group attribution shares, Track A) | FOUND | `thesis_figures_rq2_rq3.ipynb` | `results/figures/fig_shap_group_share_track_a.png` |
-| Figure 4 (SHAP group attribution shares, Track B) | FOUND | `thesis_figures_rq2_rq3.ipynb` | `results/figures/fig_shap_group_share_track_b.png` |
-| Figure 5 (Modality ablation, Track A) | FOUND | `thesis_figures_rq2_rq3.ipynb` | `results/figures/fig_modality_forest_track_a.png` |
-| Figure 6 (Modality ablation, Track B) | FOUND | `thesis_figures_rq2_rq3.ipynb` | `results/figures/fig_modality_forest_track_b.png` |
-| Table 3 (Aggregate GPI by feature group) | FOUND | `GPI_summary.ipynb` | `results/gpi_group_contribution_summary.csv` |
-| Figure 7 (GPI with SHAP attribution, structural feature groups) | FOUND | `compare_shap_ablation_gpi.ipynb` | `results/figures/evidence_comparison/evidence_comparison_structural_groups_heatmap.png` |
-| Table 4 (SRTTI↔GT mapping) | FOUND (partial) | `data/google_trends_category_mapping.ipynb` produces the candidate mapping (`data/bfs_to_gt_mapping.csv`); the final, manually-reviewed mapping is `data/bfs_to_gt_mapping_adj.csv` | No script assembles the exact printed Table 4; it is transcribed from `bfs_to_gt_mapping_adj.csv` plus manual review. |
-| Table 5 (Excluded GT categories) | FOUND (partial) | same notebook/data as Table 4 | Same caveat as Table 4. |
-| Table 6 (Publisher genre filters) | NOT FOUND (no table-generator; source constants exist) | Source-of-truth constants live in `scripts/transform_april.py` (`SRF_INCLUDE_PREFIXES`/`EXCLUDE_PREFIXES`, similarly for RTS/RSI) | No script renders these constants into Table 6; it is manually transcribed. |
-| Table 7 (Publisher keyword filters) | NOT FOUND (no table-generator; source constants exist) | `scripts/transform_april.py` (Bieri-style keyword lists per language) | Same caveat as Table 6. |
-| Table 8 (News corpus sizes) | FOUND | `news_sentiment_appendix.ipynb` | `output/appendix_news/appendix_news_corpus_summary.csv`, `appendix_news_corpus_summary_by_publisher.csv` |
-| Figure 8 (Monthly article counts/sentiment by publisher) | FOUND | `news_sentiment_appendix.ipynb` | `output/appendix_news/fig_news_monthly_counts_sentiment_by_publisher*.png/.pdf` |
-| Table 9 (Descriptive statistics) | FOUND | `appendix_tables_EDA.ipynb` | `appendix_outputs_csv/A1_descriptive_statistics_raw_units.csv` |
-| Table 10 (ADF tests) | FOUND | `appendix_tables_EDA.ipynb` | `appendix_outputs_csv/A2_adf_stationarity.csv` |
-| Table 11 (Contemporaneous correlations) | FOUND | `appendix_tables_EDA.ipynb` | `appendix_outputs_csv/A31_corr_all_2013_2025.csv`, `A31_corr_structural_2004_2025.csv` |
-| Table 12 (Lead–lag, levels) | FOUND | `appendix_tables_EDA.ipynb` | `appendix_outputs_csv/A32_lead_lag_levels.csv` |
-| Table 13 (Lead–lag, first differences) | FOUND | `appendix_tables_EDA.ipynb` | `appendix_outputs_csv/A33_lead_lag_first_differences.csv` |
-| Table 14 (Baseline specifications) | NOT FOUND (no generator) | — | Descriptive text; SARIMA/seasonal-naive specs are hardcoded constants inside `analysis_modality_ablation.ipynb`/`models.ipynb`, not rendered into a table by any script. |
-| Table 15 (Selected hyperparameters) | FOUND (source files only, no assembler) | `results/{lgbm,mlp,lstm,tft,mamba}_best_params_*.json` (30 files: 6 modality-set combinations × 5 models, written by `tuning.ipynb`/`tft_tuning.ipynb`) | No script in the repo concatenates these JSON files into the printed table; the printed table appears to use a manually selected/transcribed subset of these 30 files. |
-| Figure 9 (LSTM training diagnostics) | **NOT FOUND** (no working generator) | — | `results/figures/fig_lstm_loss_curves.png`/`fig_lstm_epochs_to_earlystop.png` exist as files. No *source* cell or script in the current tree contains the string `fig_lstm_loss_curves` or `fig_lstm_epochs_to_earlystop`. However, the *stored output* of cell 2 in `training_log_analysis.ipynb` still prints `saved -> fig_lstm_loss_curves.pdf + fig_lstm_loss_curves.png` (and the equivalent line for `fig_lstm_epochs_to_earlystop`) from a past execution, so the generating code existed at some point; a placeholder cell (`#original code`) suggests it was edited out or replaced, possibly during commit `40b546b`. |
-| Figure 10 (Mamba-inspired training diagnostics) | **NOT FOUND** (no working generator) | — | Same situation as Figure 9: files exist, no working source code found, but matching saved-output text (`saved -> fig_mamba_loss_curves.pdf + ...`) is present in the same notebook cell. |
-| Figure 11 (MLP convergence diagnostics) | FOUND | `training_log_analysis.ipynb` | `results/figures/fig_mlp_iterations_to_convergence.png`, `fig_mlp_final_train_mse.png` |
-| Figure 12 (TFT training diagnostics) | **NOT FOUND** (no working generator) | — | Same situation as Figure 9: files exist, no working source code found, but matching saved-output text (`saved -> fig_tft_loss_curves.pdf + ...`) is present in the same notebook cell. |
-| Table 16 (Benchmark coverage) | FOUND | `analysis_modality_ablation.ipynb` | `results/benchmark_error_metrics_coverage.csv` |
-| Table 17 (Full forecast accuracy) | FOUND | `analysis_modality_ablation.ipynb` | `results/benchmark_error_metrics_by_model_track_modality.csv` |
-| Table 18 (Per-horizon MASE) | FOUND | `analysis_modality_ablation.ipynb` | `results/benchmark_error_metrics_by_model_track_modality_horizon.csv` |
-| Table 19 (Model ranking) | FOUND (derived, not separately persisted) | Same source as Table 17 | No dedicated "ranking" CSV exists; the ranking is a sort of Table 17's data, presumably done at display/LaTeX-authoring time rather than saved as its own artifact. |
-| Table 20 (Pairwise significance tests) | FOUND | `models_pairwise_significance.ipynb` | `results/table2_significance/appendix_table2_pairwise_tests.csv` |
-| Table 21 (Common-time evaluation) | FOUND | `analysis_modality_ablation.ipynb` | `results/benchmark_error_metrics_by_model_track_modality_common_time.csv` |
-| Table 22 (Common-time paired inference) | FOUND | `analysis_modality_ablation.ipynb` | `results/common_time_inference/common_time_trackA_vs_trackB_paired_dm_mbb_ci.csv` |
-| Table 23 (Feature-group definitions) | FOUND | manually curated map used throughout SHAP/GPI notebooks | `results/shap_feature_group_map_manual.csv` |
-| Table 24 (Modality ablation inference) | FOUND | `analysis_modality_ablation.ipynb` | `results/modality_ablation_summary_inference.csv` |
-| Table 25 (SHAP shares) | FOUND | `SHAP_summary.ipynb` | `results/shap_model_group_share_wide.csv` |
-| Table 26 (External-modality SHAP shares) | FOUND | `SHAP_summary.ipynb` | `results/shap_external_modality_share.csv` |
-| Table 27 (Full GPI inference) | FOUND | `GPI_summary.ipynb` | `results/gpi_group_contribution_inference.csv` |
-| Table 28 (SHAP–GPI evidence comparison) | FOUND | `compare_shap_ablation_gpi.ipynb` | `results/evidence_comparison_external_modalities.csv` |
-| Table 29 (SHAP–GPI quadrant summary) | FOUND | `compare_shap_ablation_gpi.ipynb` | `results/evidence_comparison_shap_gpi_quadrants.csv` |
-| Figure 13 (External-modality evidence heatmap) | FOUND | `compare_shap_ablation_gpi.ipynb` | `results/figures/evidence_comparison/evidence_comparison_external_modalities_heatmap.png` |
-| Figure 14 (SHAP vs. GPI scatter) | FOUND | `compare_shap_ablation_gpi.ipynb` | `results/figures/evidence_comparison/evidence_comparison_shap_vs_gpi_scatter_track_A.png`, `..._track_B.png` |
+| Table 1 — Dataset Overview | NOT FOUND (no generator) | — | Hand-authored in LaTeX from underlying per-modality notebooks; no script produces this table as a CSV/TeX artifact. |
+| Figure 1 — Overview of Monthly Time Series | FOUND | `appendix_tables_EDA.ipynb` | `results/figures/fig1_time_series_raw_units.png` |
+| Table 2 — MASE by Track/Modality/Model | FOUND | `models_pairwise_significance.ipynb` | `results/table2_significance/table2_reproduction_check.csv` |
+| Figure 2 — Structural-Only Mean MASE | FOUND | `analysis_modality_ablation.ipynb` | `results/figure_structural_mase_track_comparison_common_time_ci.csv`; `results/figures/fig_structural_mase_track_comparison_common_time_ci.png` |
+| Figure 3 — SHAP Group Shares, Track A | FOUND | `thesis_figures_rq2_rq3.ipynb` | `results/figures/fig_shap_group_share_track_a.png` |
+| Figure 4 — SHAP Group Shares, Track B | FOUND | `thesis_figures_rq2_rq3.ipynb` | `results/figures/fig_shap_group_share_track_b.png` |
+| Figure 5 — Modality Ablation, Track A | FOUND | `thesis_figures_rq2_rq3.ipynb` | `results/figures/fig_modality_forest_track_a.png` |
+| Figure 6 — Modality Ablation, Track B | FOUND | `thesis_figures_rq2_rq3.ipynb` | `results/figures/fig_modality_forest_track_b.png` |
+| Table 3 — Aggregate GPI by Feature Group | FOUND | `GPI_summary.ipynb` | `results/gpi_group_contribution_summary.csv` |
+| Figure 7 — GPI with SHAP Attribution, Structural Groups | FOUND | `compare_shap_ablation_gpi.ipynb` | `results/figures/evidence_comparison/evidence_comparison_structural_groups_heatmap.png` |
+| Table 4 — SRTTI↔GT Category Mapping | FOUND (partial) | `data/google_trends_category_mapping.ipynb` produces the candidate mapping (`data/bfs_to_gt_mapping.csv`); the final manually-reviewed mapping is `data/bfs_to_gt_mapping_adj.csv` | No script assembles the exact printed table; it is transcribed from `bfs_to_gt_mapping_adj.csv` after manual review. |
+| Table 5 — Publisher Genre Filters | NOT FOUND (no generator; source constants exist) | `scripts/transform_april.py` (`SRF_INCLUDE_PREFIXES`/`EXCLUDE_PREFIXES`, similarly for RTS/RSI) | No script renders these constants into a table; manually transcribed. |
+| Table 6 — Publisher Keyword Filters | NOT FOUND (no generator; source constants exist) | `scripts/transform_april.py` (Bieri-style keyword lists per language) | Same caveat as Table 5. |
+| Table 7 — News Corpus Size Before and After Filtering | FOUND | `news_sentiment_appendix.ipynb` | `output/appendix_news/appendix_news_corpus_summary.csv`, `appendix_news_corpus_summary_by_publisher.csv` |
+| Figure 8 — Monthly Article Counts/Sentiment by Publisher | FOUND | `news_sentiment_appendix.ipynb` | `output/appendix_news/fig_news_monthly_counts_sentiment_by_publisher_strong.png/.pdf` |
+| Table 8 — Descriptive Statistics | FOUND | `appendix_tables_EDA.ipynb` | `appendix_outputs_csv/A1_descriptive_statistics_raw_units.csv` |
+| Table 9 — ADF Stationarity Tests | FOUND | `appendix_tables_EDA.ipynb` | `appendix_outputs_csv/A2_adf_stationarity.csv` |
+| Table 10 — Contemporaneous Correlations | FOUND | `appendix_tables_EDA.ipynb` | `appendix_outputs_csv/A31_corr_all_2013_2025.csv`, `A31_corr_structural_2004_2025.csv` |
+| Table 11 — Lead–Lag Correlations, Levels | FOUND | `appendix_tables_EDA.ipynb` | `appendix_outputs_csv/A32_lead_lag_levels.csv` |
+| Table 12 — Lead–Lag Correlations, First Differences | FOUND | `appendix_tables_EDA.ipynb` | `appendix_outputs_csv/A33_lead_lag_first_differences.csv` |
+| Table 13 — Classical Baseline Model Specifications | NOT FOUND (no combined generator) | Seasonal-naïve and SARIMA specifications are defined in `models.ipynb`; SARIMAX specifications are defined in `sarimax.ipynb`. | No script renders the complete combined thesis table; it is manually assembled from the available baseline code. |
+| Table 14 — SARIMAX Order-selection Audit | FOUND | `sarimax.ipynb` | `results/sarimax_order_audit.csv` (tracked) |
+| Table 15 — Selected Hyperparameters | FOUND (source files only, no assembler) | `tuning.ipynb` / `tft_tuning.ipynb` → 30 JSON files (`results/{lgbm,mlp,lstm,tft,mamba}_best_params_*.json`) | No script assembles the printed table; it is a manually selected/transcribed subset of those 30 files. |
+| Figure 9 — LSTM Training Diagnostics | FOUND | `training_log_analysis.ipynb` | `results/figures/fig_lstm_loss_curves.png`, `fig_lstm_epochs_to_earlystop.png`; also writes `results/wandb_lstm_epoch_rows.csv`. |
+| Figure 10 — Mamba-inspired Training Diagnostics | FOUND | `training_log_analysis.ipynb` | `results/figures/fig_mamba_loss_curves.png`, `fig_mamba_epochs_to_earlystop.png`; also writes `results/wandb_mamba_epoch_rows.csv`. |
+| Figure 11 — MLP Convergence Diagnostics | FOUND | `training_log_analysis.ipynb` | `results/figures/fig_mlp_iterations_to_convergence.png`, `fig_mlp_final_train_mse.png`; also writes `results/mlp_wandb_summary.csv`. |
+| Figure 12 — TFT Training Diagnostics | FOUND | `training_log_analysis.ipynb` | `results/figures/fig_tft_loss_curves.png`, `fig_tft_epochs_to_earlystop.png`; also writes `results/wandb_tft_epoch_rows.csv`. |
+| Table 16 — Benchmark Coverage | FOUND | `analysis_modality_ablation.ipynb` | `results/benchmark_error_metrics_coverage.csv` |
+| Table 17 — Full Forecast Accuracy | FOUND | `analysis_modality_ablation.ipynb` | `results/benchmark_error_metrics_by_model_track_modality.csv` |
+| Table 18 — Per-horizon MASE | FOUND | `analysis_modality_ablation.ipynb` | `results/benchmark_error_metrics_by_model_track_modality_horizon.csv` |
+| Table 19 — Pairwise Tests for Structural-Only Errors | FOUND | `models_pairwise_significance.ipynb` | `results/table2_significance/appendix_table2_pairwise_tests.csv` |
+| Table 20 — Forecast Accuracy in Common-Time Window | FOUND | `analysis_modality_ablation.ipynb` | `results/benchmark_error_metrics_by_model_track_modality_common_time.csv` |
+| Table 21 — Paired Common-Origin Track A vs Track B | FOUND | `analysis_modality_ablation.ipynb` | `results/common_time_inference/common_time_trackA_vs_trackB_paired_dm_mbb_ci.csv` |
+| Table 22 — Feature-group Definitions | FOUND (manually curated) | manually curated map used throughout SHAP/GPI notebooks | `results/shap_feature_group_map_manual.csv` |
+| Table 23 — Full Modality-ablation Inference | FOUND | `analysis_modality_ablation.ipynb` | `results/modality_ablation_summary_inference.csv` |
+| Table 24 — Full SHAP Feature-group Shares | FOUND | `SHAP_summary.ipynb` | `results/shap_model_group_share_wide.csv` |
+| Table 25 — Full GPI Inference | FOUND | `GPI_summary.ipynb` | `results/gpi_group_contribution_inference.csv` |
+| Table 26 — External-modality Evidence Comparison | FOUND | `compare_shap_ablation_gpi.ipynb` | `results/evidence_comparison_external_modalities.csv` |
+| Table 27 — SHAP–GPI Quadrant Summary | FOUND | `compare_shap_ablation_gpi.ipynb` | `results/evidence_comparison_shap_gpi_quadrants.csv` |
+| Figure 13 — External-Modality Evidence Heatmap | FOUND | `compare_shap_ablation_gpi.ipynb` | `results/figures/evidence_comparison/evidence_comparison_external_modalities_heatmap.png` |
+| Figure 14 — SHAP vs. GPI Scatter | FOUND | `compare_shap_ablation_gpi.ipynb` | `results/figures/evidence_comparison/evidence_comparison_shap_vs_gpi_scatter_track_A.png`, `..._track_B.png` |
 
 ---
 
-## 10. Other notable findings
+## 9. Other notable findings
 
 - `.env` exists locally (gitignored) with SRG SSR API credential variable names only
   (values not inspected/printed): `SRGSSR_BASE_URL`, `SRGSSR_OAUTH_TOKEN_URL`,
   `SRGSSR_OAUTH_CLIENT_ID`, `SRGSSR_OAUTH_CLIENT_SECRET`, `SRGSSR_ARTICLES_API_KEY`.
 - No `LICENSE` file anywhere in the repository.
-- `README.md` exists and is synchronized with this inventory for the restored
-  environment files and pytest suite.
 - `.github/workflows/` directory exists but is empty — no CI is configured.
 - `data/sentiment_local.ipynb` cell 1 runs `!pip install -q duckdb transformers torch
   sentencepiece pyarrow pandas` inline. This was an ad hoc notebook-level install

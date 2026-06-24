@@ -35,6 +35,9 @@ results/mamba_shap_partials/
 
 #wandb results
 results/wandb*
+!results/wandb_lstm_epoch_rows.csv
+!results/wandb_mamba_epoch_rows.csv
+!results/wandb_tft_epoch_rows.csv
 
 # Large benchmark CSVs
 results/gpi_*_benchmark_only.csv
