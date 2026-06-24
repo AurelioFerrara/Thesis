@@ -1,10 +1,11 @@
 import pytest
-from srgssr_articles.settings import Settings
-from srgssr_articles.auth import OAuthClientCredentials
 
-def test_oauth_is_approved():
-    s = Settings()
-    auth = OAuthClientCredentials(s)
+
+@pytest.mark.live
+def test_oauth_is_approved(settings):
+    from srgssr_articles.auth import OAuthClientCredentials
+
+    auth = OAuthClientCredentials(settings)
     try:
         token = auth.get_token()
     except RuntimeError as e:

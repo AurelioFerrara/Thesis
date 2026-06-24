@@ -1,0 +1,430 @@
+track,fold_idx,origin_date,delta_ase,n_horizons,model,comparison,base_modality,test_modality
+A,121,2014-02-01,-0.07200499999999999,6,sarimax,GT vs structural,structural,structural_gt
+A,122,2014-03-01,-0.04883150000000003,6,sarimax,GT vs structural,structural,structural_gt
+A,123,2014-04-01,-0.06123949999999998,6,sarimax,GT vs structural,structural,structural_gt
+A,124,2014-05-01,-0.05181716666666666,6,sarimax,GT vs structural,structural,structural_gt
+A,125,2014-06-01,-0.00975283333333333,6,sarimax,GT vs structural,structural,structural_gt
+A,126,2014-07-01,0.02046016666666668,6,sarimax,GT vs structural,structural,structural_gt
+A,127,2014-08-01,0.05619549999999999,6,sarimax,GT vs structural,structural,structural_gt
+A,129,2014-10-01,0.02617850000000001,6,sarimax,GT vs structural,structural,structural_gt
+A,130,2014-11-01,-0.03420666666666669,6,sarimax,GT vs structural,structural,structural_gt
+A,131,2014-12-01,0.022913666666666683,6,sarimax,GT vs structural,structural,structural_gt
+A,132,2015-01-01,-0.0935578333333333,6,sarimax,GT vs structural,structural,structural_gt
+A,133,2015-02-01,0.03879083333333336,6,sarimax,GT vs structural,structural,structural_gt
+A,134,2015-03-01,0.08429766666666667,6,sarimax,GT vs structural,structural,structural_gt
+A,135,2015-04-01,0.20090533333333335,6,sarimax,GT vs structural,structural,structural_gt
+A,137,2015-06-01,0.09904383333333333,6,sarimax,GT vs structural,structural,structural_gt
+A,138,2015-07-01,0.25615166666666667,6,sarimax,GT vs structural,structural,structural_gt
+A,139,2015-08-01,0.5071666666666667,6,sarimax,GT vs structural,structural,structural_gt
+A,140,2015-09-01,0.2201913333333333,6,sarimax,GT vs structural,structural,structural_gt
+A,141,2015-10-01,0.255488,6,sarimax,GT vs structural,structural,structural_gt
+A,142,2015-11-01,0.26972866666666667,6,sarimax,GT vs structural,structural,structural_gt
+A,143,2015-12-01,0.09567049999999999,6,sarimax,GT vs structural,structural,structural_gt
+A,145,2016-02-01,-0.491473,6,sarimax,GT vs structural,structural,structural_gt
+A,146,2016-03-01,-0.4139158333333333,6,sarimax,GT vs structural,structural,structural_gt
+A,147,2016-04-01,-0.41582483333333337,6,sarimax,GT vs structural,structural,structural_gt
+A,148,2016-05-01,-0.340797,6,sarimax,GT vs structural,structural,structural_gt
+A,149,2016-06-01,-0.22345183333333338,6,sarimax,GT vs structural,structural,structural_gt
+A,150,2016-07-01,-0.11374583333333328,6,sarimax,GT vs structural,structural,structural_gt
+A,151,2016-08-01,0.02947033333333331,6,sarimax,GT vs structural,structural,structural_gt
+A,153,2016-10-01,-0.022849833333333344,6,sarimax,GT vs structural,structural,structural_gt
+A,154,2016-11-01,-0.052834833333333296,6,sarimax,GT vs structural,structural,structural_gt
+A,155,2016-12-01,-0.021264166666666678,6,sarimax,GT vs structural,structural,structural_gt
+A,156,2017-01-01,-0.09479450000000005,6,sarimax,GT vs structural,structural,structural_gt
+A,157,2017-02-01,-0.09144200000000002,6,sarimax,GT vs structural,structural,structural_gt
+A,158,2017-03-01,-0.036291833333333336,6,sarimax,GT vs structural,structural,structural_gt
+A,159,2017-04-01,0.14407950000000003,6,sarimax,GT vs structural,structural,structural_gt
+A,161,2017-06-01,0.15520549999999997,6,sarimax,GT vs structural,structural,structural_gt
+A,162,2017-07-01,-0.045699500000000025,6,sarimax,GT vs structural,structural,structural_gt
+A,163,2017-08-01,-0.025305000000000005,6,sarimax,GT vs structural,structural,structural_gt
+A,164,2017-09-01,-0.022372000000000006,6,sarimax,GT vs structural,structural,structural_gt
+A,165,2017-10-01,-0.020086166666666655,6,sarimax,GT vs structural,structural,structural_gt
+A,166,2017-11-01,-0.014394333333333356,6,sarimax,GT vs structural,structural,structural_gt
+A,167,2017-12-01,0.16241566666666665,6,sarimax,GT vs structural,structural,structural_gt
+A,169,2018-02-01,0.09330599999999999,6,sarimax,GT vs structural,structural,structural_gt
+A,170,2018-03-01,0.09106233333333334,6,sarimax,GT vs structural,structural,structural_gt
+A,171,2018-04-01,0.13600749999999998,6,sarimax,GT vs structural,structural,structural_gt
+A,172,2018-05-01,0.018274666666666703,6,sarimax,GT vs structural,structural,structural_gt
+A,173,2018-06-01,0.12199850000000001,6,sarimax,GT vs structural,structural,structural_gt
+A,174,2018-07-01,0.34686066666666665,6,sarimax,GT vs structural,structural,structural_gt
+A,175,2018-08-01,0.5699565000000001,6,sarimax,GT vs structural,structural,structural_gt
+A,177,2018-10-01,0.2724645,6,sarimax,GT vs structural,structural,structural_gt
+A,178,2018-11-01,0.2081385,6,sarimax,GT vs structural,structural,structural_gt
+A,179,2018-12-01,0.03924966666666666,6,sarimax,GT vs structural,structural,structural_gt
+A,180,2019-01-01,0.05325033333333332,6,sarimax,GT vs structural,structural,structural_gt
+A,181,2019-02-01,0.2570593333333333,6,sarimax,GT vs structural,structural,structural_gt
+A,182,2019-03-01,0.12562616666666668,6,sarimax,GT vs structural,structural,structural_gt
+A,183,2019-04-01,0.36408083333333335,6,sarimax,GT vs structural,structural,structural_gt
+A,185,2019-06-01,0.05246866666666666,6,sarimax,GT vs structural,structural,structural_gt
+A,186,2019-07-01,-0.24144449999999998,6,sarimax,GT vs structural,structural,structural_gt
+A,187,2019-08-01,-0.2519821666666667,6,sarimax,GT vs structural,structural,structural_gt
+A,188,2019-09-01,-0.24870233333333336,6,sarimax,GT vs structural,structural,structural_gt
+A,189,2019-10-01,-0.068044,6,sarimax,GT vs structural,structural,structural_gt
+A,190,2019-11-01,-0.010434000000000268,6,sarimax,GT vs structural,structural,structural_gt
+A,191,2019-12-01,0.059298333333333404,6,sarimax,GT vs structural,structural,structural_gt
+A,193,2020-02-01,0.18421883333333344,6,sarimax,GT vs structural,structural,structural_gt
+A,194,2020-03-01,0.13729883333333368,6,sarimax,GT vs structural,structural,structural_gt
+A,195,2020-04-01,0.20825700000000005,6,sarimax,GT vs structural,structural,structural_gt
+A,196,2020-05-01,0.11180350000000001,6,sarimax,GT vs structural,structural,structural_gt
+A,197,2020-06-01,0.41150666666666663,6,sarimax,GT vs structural,structural,structural_gt
+A,198,2020-07-01,0.1360131666666667,6,sarimax,GT vs structural,structural,structural_gt
+A,199,2020-08-01,-0.0036610000000000717,6,sarimax,GT vs structural,structural,structural_gt
+A,201,2020-10-01,-0.023286666666666695,6,sarimax,GT vs structural,structural,structural_gt
+A,202,2020-11-01,-0.015917666666666774,6,sarimax,GT vs structural,structural,structural_gt
+A,203,2020-12-01,0.0004216666666666258,6,sarimax,GT vs structural,structural,structural_gt
+A,204,2021-01-01,-0.0029504999999998005,6,sarimax,GT vs structural,structural,structural_gt
+A,205,2021-02-01,0.0016703333333331696,6,sarimax,GT vs structural,structural,structural_gt
+A,206,2021-03-01,-0.01602199999999986,6,sarimax,GT vs structural,structural,structural_gt
+A,207,2021-04-01,0.006159333333333313,6,sarimax,GT vs structural,structural,structural_gt
+A,209,2021-06-01,-0.0016308333333334053,6,sarimax,GT vs structural,structural,structural_gt
+A,210,2021-07-01,-0.005566166666666654,6,sarimax,GT vs structural,structural,structural_gt
+A,211,2021-08-01,0.009830166666666659,6,sarimax,GT vs structural,structural,structural_gt
+A,212,2021-09-01,0.007030166666666671,6,sarimax,GT vs structural,structural,structural_gt
+A,213,2021-10-01,0.011592333333333288,6,sarimax,GT vs structural,structural,structural_gt
+A,214,2021-11-01,0.006259499999999964,6,sarimax,GT vs structural,structural,structural_gt
+A,215,2021-12-01,-0.00967166666666667,6,sarimax,GT vs structural,structural,structural_gt
+A,217,2022-02-01,-0.015653499999999914,6,sarimax,GT vs structural,structural,structural_gt
+A,218,2022-03-01,-0.039002333333333326,6,sarimax,GT vs structural,structural,structural_gt
+A,219,2022-04-01,-0.01902483333333327,6,sarimax,GT vs structural,structural,structural_gt
+A,220,2022-05-01,0.04398400000000002,6,sarimax,GT vs structural,structural,structural_gt
+A,221,2022-06-01,-0.0676046666666667,6,sarimax,GT vs structural,structural,structural_gt
+A,222,2022-07-01,-0.0940865,6,sarimax,GT vs structural,structural,structural_gt
+A,223,2022-08-01,-0.01758749999999999,6,sarimax,GT vs structural,structural,structural_gt
+A,225,2022-10-01,-0.06172283333333332,6,sarimax,GT vs structural,structural,structural_gt
+A,226,2022-11-01,-0.04311250000000005,6,sarimax,GT vs structural,structural,structural_gt
+A,227,2022-12-01,-0.023184,6,sarimax,GT vs structural,structural,structural_gt
+A,228,2023-01-01,0.006992833333333341,6,sarimax,GT vs structural,structural,structural_gt
+A,229,2023-02-01,-0.008864333333333307,6,sarimax,GT vs structural,structural,structural_gt
+A,230,2023-03-01,-0.02162083333333333,6,sarimax,GT vs structural,structural,structural_gt
+A,231,2023-04-01,-0.016292333333333336,6,sarimax,GT vs structural,structural,structural_gt
+A,233,2023-06-01,-0.06494000000000001,6,sarimax,GT vs structural,structural,structural_gt
+A,234,2023-07-01,-0.08477300000000003,6,sarimax,GT vs structural,structural,structural_gt
+A,235,2023-08-01,-0.14972366666666667,6,sarimax,GT vs structural,structural,structural_gt
+A,236,2023-09-01,-0.082211,6,sarimax,GT vs structural,structural,structural_gt
+A,237,2023-10-01,-0.08414099999999998,6,sarimax,GT vs structural,structural,structural_gt
+A,238,2023-11-01,0.027070999999999998,6,sarimax,GT vs structural,structural,structural_gt
+A,239,2023-12-01,-0.061066166666666664,6,sarimax,GT vs structural,structural,structural_gt
+A,241,2024-02-01,-0.031673333333333345,6,sarimax,GT vs structural,structural,structural_gt
+A,242,2024-03-01,-0.013212666666666706,6,sarimax,GT vs structural,structural,structural_gt
+A,243,2024-04-01,-0.0362815,6,sarimax,GT vs structural,structural,structural_gt
+A,244,2024-05-01,-0.012842999999999986,6,sarimax,GT vs structural,structural,structural_gt
+A,245,2024-06-01,-0.016722166666666653,6,sarimax,GT vs structural,structural,structural_gt
+A,246,2024-07-01,0.01433966666666662,6,sarimax,GT vs structural,structural,structural_gt
+A,247,2024-08-01,0.1109088333333333,6,sarimax,GT vs structural,structural,structural_gt
+A,249,2024-10-01,0.04903799999999999,6,sarimax,GT vs structural,structural,structural_gt
+A,250,2024-11-01,0.018927333333333306,6,sarimax,GT vs structural,structural,structural_gt
+A,251,2024-12-01,-0.11471949999999999,6,sarimax,GT vs structural,structural,structural_gt
+A,252,2025-01-01,-0.10370250000000003,6,sarimax,GT vs structural,structural,structural_gt
+A,253,2025-02-01,-0.038324499999999984,6,sarimax,GT vs structural,structural,structural_gt
+A,254,2025-03-01,-0.005763000000000026,6,sarimax,GT vs structural,structural,structural_gt
+A,255,2025-04-01,-0.018049166666666658,6,sarimax,GT vs structural,structural,structural_gt
+A,257,2025-06-01,0.027933833333333335,6,sarimax,GT vs structural,structural,structural_gt
+A,258,2025-07-01,0.11290716666666667,6,sarimax,GT vs structural,structural,structural_gt
+B,61,2018-02-01,0.5010866666666667,6,sarimax,GT vs structural,structural,structural_gt
+B,62,2018-03-01,0.2857895,6,sarimax,GT vs structural,structural,structural_gt
+B,63,2018-04-01,0.16998083333333336,6,sarimax,GT vs structural,structural,structural_gt
+B,77,2019-06-01,0.28297550000000005,6,sarimax,GT vs structural,structural,structural_gt
+B,78,2019-07-01,-0.15349266666666664,6,sarimax,GT vs structural,structural,structural_gt
+B,79,2019-08-01,-0.22315050000000003,6,sarimax,GT vs structural,structural,structural_gt
+B,81,2019-10-01,-0.0065393333333333414,6,sarimax,GT vs structural,structural,structural_gt
+B,82,2019-11-01,-0.003989833333333068,6,sarimax,GT vs structural,structural,structural_gt
+B,83,2019-12-01,0.07544816666666664,6,sarimax,GT vs structural,structural,structural_gt
+B,84,2020-01-01,0.10640833333333354,6,sarimax,GT vs structural,structural,structural_gt
+B,86,2020-03-01,0.13601316666666655,6,sarimax,GT vs structural,structural,structural_gt
+B,87,2020-04-01,0.03805933333333359,6,sarimax,GT vs structural,structural,structural_gt
+B,88,2020-05-01,0.038102500000000816,6,sarimax,GT vs structural,structural,structural_gt
+B,89,2020-06-01,0.07955700000000017,6,sarimax,GT vs structural,structural,structural_gt
+B,91,2020-08-01,0.16261300000000015,6,sarimax,GT vs structural,structural,structural_gt
+B,92,2020-09-01,0.5070145,6,sarimax,GT vs structural,structural,structural_gt
+B,93,2020-10-01,0.40682399999999985,6,sarimax,GT vs structural,structural,structural_gt
+B,94,2020-11-01,0.18025383333333336,6,sarimax,GT vs structural,structural,structural_gt
+B,96,2021-01-01,-0.4347125,6,sarimax,GT vs structural,structural,structural_gt
+B,97,2021-02-01,-1.0158578333333335,6,sarimax,GT vs structural,structural,structural_gt
+B,98,2021-03-01,-1.099062166666667,6,sarimax,GT vs structural,structural,structural_gt
+B,99,2021-04-01,0.2752316666666667,6,sarimax,GT vs structural,structural,structural_gt
+B,101,2021-06-01,0.5632546666666666,6,sarimax,GT vs structural,structural,structural_gt
+B,102,2021-07-01,0.9030776666666668,6,sarimax,GT vs structural,structural,structural_gt
+B,103,2021-08-01,0.6076358333333335,6,sarimax,GT vs structural,structural,structural_gt
+B,104,2021-09-01,0.42944716666666666,6,sarimax,GT vs structural,structural,structural_gt
+B,106,2021-11-01,-0.8980276666666666,6,sarimax,GT vs structural,structural,structural_gt
+B,107,2021-12-01,-1.7009676666666669,6,sarimax,GT vs structural,structural,structural_gt
+B,108,2022-01-01,-2.0401458333333333,6,sarimax,GT vs structural,structural,structural_gt
+B,109,2022-02-01,-2.080274166666667,6,sarimax,GT vs structural,structural,structural_gt
+B,111,2022-04-01,-1.5826035,6,sarimax,GT vs structural,structural,structural_gt
+B,112,2022-05-01,-0.049959166666666645,6,sarimax,GT vs structural,structural,structural_gt
+B,113,2022-06-01,0.12845083333333332,6,sarimax,GT vs structural,structural,structural_gt
+B,114,2022-07-01,0.07512599999999998,6,sarimax,GT vs structural,structural,structural_gt
+B,116,2022-09-01,0.026928999999999967,6,sarimax,GT vs structural,structural,structural_gt
+B,117,2022-10-01,0.05389149999999998,6,sarimax,GT vs structural,structural,structural_gt
+B,118,2022-11-01,0.049180166666666685,6,sarimax,GT vs structural,structural,structural_gt
+B,119,2022-12-01,-0.02116233333333335,6,sarimax,GT vs structural,structural,structural_gt
+B,121,2023-02-01,-0.09200666666666668,6,sarimax,GT vs structural,structural,structural_gt
+B,122,2023-03-01,-0.1569725,6,sarimax,GT vs structural,structural,structural_gt
+B,123,2023-04-01,-0.10582483333333335,6,sarimax,GT vs structural,structural,structural_gt
+B,124,2023-05-01,-0.17757283333333337,6,sarimax,GT vs structural,structural,structural_gt
+B,126,2023-07-01,0.03878799999999999,6,sarimax,GT vs structural,structural,structural_gt
+B,127,2023-08-01,-0.04996283333333331,6,sarimax,GT vs structural,structural,structural_gt
+B,128,2023-09-01,0.005112666666666647,6,sarimax,GT vs structural,structural,structural_gt
+B,129,2023-10-01,0.0437113333333333,6,sarimax,GT vs structural,structural,structural_gt
+B,131,2023-12-01,-0.11401216666666668,6,sarimax,GT vs structural,structural,structural_gt
+B,132,2024-01-01,-0.04048383333333331,6,sarimax,GT vs structural,structural,structural_gt
+B,133,2024-02-01,-0.039627166666666686,6,sarimax,GT vs structural,structural,structural_gt
+B,134,2024-03-01,-0.12053883333333336,6,sarimax,GT vs structural,structural,structural_gt
+B,136,2024-05-01,0.025255333333333352,6,sarimax,GT vs structural,structural,structural_gt
+B,137,2024-06-01,0.16631066666666663,6,sarimax,GT vs structural,structural,structural_gt
+B,138,2024-07-01,0.10804683333333336,6,sarimax,GT vs structural,structural,structural_gt
+B,139,2024-08-01,0.3961135,6,sarimax,GT vs structural,structural,structural_gt
+B,141,2024-10-01,0.23717816666666666,6,sarimax,GT vs structural,structural,structural_gt
+B,142,2024-11-01,0.1992115,6,sarimax,GT vs structural,structural,structural_gt
+B,143,2024-12-01,-0.09299816666666666,6,sarimax,GT vs structural,structural,structural_gt
+B,144,2025-01-01,0.0026923333333333335,6,sarimax,GT vs structural,structural,structural_gt
+B,146,2025-03-01,-0.08564133333333336,6,sarimax,GT vs structural,structural,structural_gt
+B,147,2025-04-01,0.0027703333333333143,6,sarimax,GT vs structural,structural,structural_gt
+B,148,2025-05-01,0.07249333333333334,6,sarimax,GT vs structural,structural,structural_gt
+B,149,2025-06-01,0.13731083333333335,6,sarimax,GT vs structural,structural,structural_gt
+B,61,2018-02-01,0.00906933333333331,6,sarimax,news vs structural,structural,structural_news
+B,62,2018-03-01,2.4822375,6,sarimax,news vs structural,structural,structural_news
+B,63,2018-04-01,-0.016855833333333292,6,sarimax,news vs structural,structural,structural_news
+B,76,2019-05-01,-0.20100549999999995,6,sarimax,news vs structural,structural,structural_news
+B,77,2019-06-01,0.051879666666666685,6,sarimax,news vs structural,structural,structural_news
+B,78,2019-07-01,0.00641083333333332,6,sarimax,news vs structural,structural,structural_news
+B,79,2019-08-01,0.16468949999999996,6,sarimax,news vs structural,structural,structural_news
+B,81,2019-10-01,0.045486500000000006,6,sarimax,news vs structural,structural,structural_news
+B,82,2019-11-01,-0.02144983333333333,6,sarimax,news vs structural,structural,structural_news
+B,83,2019-12-01,-0.00834699999999991,6,sarimax,news vs structural,structural,structural_news
+B,84,2020-01-01,0.02314383333333342,6,sarimax,news vs structural,structural,structural_news
+B,86,2020-03-01,0.00601883333333338,6,sarimax,news vs structural,structural,structural_news
+B,87,2020-04-01,-0.11530383333333294,6,sarimax,news vs structural,structural,structural_news
+B,88,2020-05-01,0.015820666666666778,6,sarimax,news vs structural,structural,structural_news
+B,89,2020-06-01,0.19686433333333309,6,sarimax,news vs structural,structural,structural_news
+B,91,2020-08-01,-0.34265583333333316,6,sarimax,news vs structural,structural,structural_news
+B,92,2020-09-01,-0.27850949999999997,6,sarimax,news vs structural,structural,structural_news
+B,93,2020-10-01,-0.12462383333333325,6,sarimax,news vs structural,structural,structural_news
+B,94,2020-11-01,-0.2612491666666669,6,sarimax,news vs structural,structural,structural_news
+B,96,2021-01-01,-0.23422150000000005,6,sarimax,news vs structural,structural,structural_news
+B,97,2021-02-01,-0.3818331666666667,6,sarimax,news vs structural,structural,structural_news
+B,98,2021-03-01,-0.19425533333333334,6,sarimax,news vs structural,structural,structural_news
+B,99,2021-04-01,-0.30142566666666665,6,sarimax,news vs structural,structural,structural_news
+B,101,2021-06-01,-0.03069249999999998,6,sarimax,news vs structural,structural,structural_news
+B,102,2021-07-01,-0.025027499999999998,6,sarimax,news vs structural,structural,structural_news
+B,103,2021-08-01,-0.017896166666666647,6,sarimax,news vs structural,structural,structural_news
+B,104,2021-09-01,-0.035604833333333384,6,sarimax,news vs structural,structural,structural_news
+B,106,2021-11-01,-0.10160716666666658,6,sarimax,news vs structural,structural,structural_news
+B,107,2021-12-01,-0.09833650000000009,6,sarimax,news vs structural,structural,structural_news
+B,108,2022-01-01,-0.12435583333333339,6,sarimax,news vs structural,structural,structural_news
+B,109,2022-02-01,-0.1345956666666667,6,sarimax,news vs structural,structural,structural_news
+B,111,2022-04-01,-1.7765333333333333,6,sarimax,news vs structural,structural,structural_news
+B,112,2022-05-01,-0.038769,6,sarimax,news vs structural,structural,structural_news
+B,113,2022-06-01,0.09700966666666666,6,sarimax,news vs structural,structural,structural_news
+B,114,2022-07-01,0.08248433333333331,6,sarimax,news vs structural,structural,structural_news
+B,116,2022-09-01,-0.0167576666666667,6,sarimax,news vs structural,structural,structural_news
+B,117,2022-10-01,0.046159166666666675,6,sarimax,news vs structural,structural,structural_news
+B,118,2022-11-01,0.09350183333333334,6,sarimax,news vs structural,structural,structural_news
+B,119,2022-12-01,0.013194999999999993,6,sarimax,news vs structural,structural,structural_news
+B,121,2023-02-01,0.05972616666666669,6,sarimax,news vs structural,structural,structural_news
+B,122,2023-03-01,-0.1949628333333333,6,sarimax,news vs structural,structural,structural_news
+B,123,2023-04-01,0.005687166666666632,6,sarimax,news vs structural,structural,structural_news
+B,124,2023-05-01,-0.1769456666666667,6,sarimax,news vs structural,structural,structural_news
+B,126,2023-07-01,-0.14707100000000004,6,sarimax,news vs structural,structural,structural_news
+B,127,2023-08-01,0.1915501666666667,6,sarimax,news vs structural,structural,structural_news
+B,128,2023-09-01,0.21000433333333332,6,sarimax,news vs structural,structural,structural_news
+B,129,2023-10-01,0.00031866666666666155,6,sarimax,news vs structural,structural,structural_news
+B,131,2023-12-01,0.019246000000000006,6,sarimax,news vs structural,structural,structural_news
+B,132,2024-01-01,0.09555050000000002,6,sarimax,news vs structural,structural,structural_news
+B,133,2024-02-01,0.1268093333333333,6,sarimax,news vs structural,structural,structural_news
+B,134,2024-03-01,0.0018308333333333555,6,sarimax,news vs structural,structural,structural_news
+B,136,2024-05-01,0.16482116666666669,6,sarimax,news vs structural,structural,structural_news
+B,137,2024-06-01,0.0818725,6,sarimax,news vs structural,structural,structural_news
+B,138,2024-07-01,0.16454883333333334,6,sarimax,news vs structural,structural,structural_news
+B,139,2024-08-01,0.076324,6,sarimax,news vs structural,structural,structural_news
+B,141,2024-10-01,-0.016242000000000013,6,sarimax,news vs structural,structural,structural_news
+B,142,2024-11-01,-0.184558,6,sarimax,news vs structural,structural,structural_news
+B,143,2024-12-01,0.039421999999999985,6,sarimax,news vs structural,structural,structural_news
+B,144,2025-01-01,0.04332900000000003,6,sarimax,news vs structural,structural,structural_news
+B,146,2025-03-01,-0.09297733333333334,6,sarimax,news vs structural,structural,structural_news
+B,147,2025-04-01,-0.11327516666666669,6,sarimax,news vs structural,structural,structural_news
+B,148,2025-05-01,0.21869366666666668,6,sarimax,news vs structural,structural,structural_news
+B,149,2025-06-01,0.26225366666666666,6,sarimax,news vs structural,structural,structural_news
+B,61,2018-02-01,0.5287168333333333,6,sarimax,full vs structural,structural,full_multimodal
+B,64,2018-05-01,-0.056775666666666606,6,sarimax,full vs structural,structural,full_multimodal
+B,76,2019-05-01,0.349561,6,sarimax,full vs structural,structural,full_multimodal
+B,77,2019-06-01,0.28041983333333337,6,sarimax,full vs structural,structural,full_multimodal
+B,78,2019-07-01,-0.1899175,6,sarimax,full vs structural,structural,full_multimodal
+B,79,2019-08-01,-0.15767183333333334,6,sarimax,full vs structural,structural,full_multimodal
+B,81,2019-10-01,0.021364333333333364,6,sarimax,full vs structural,structural,full_multimodal
+B,82,2019-11-01,-0.014505499999999796,6,sarimax,full vs structural,structural,full_multimodal
+B,83,2019-12-01,0.07634749999999968,6,sarimax,full vs structural,structural,full_multimodal
+B,84,2020-01-01,0.10862016666666664,6,sarimax,full vs structural,structural,full_multimodal
+B,86,2020-03-01,0.10283666666666669,6,sarimax,full vs structural,structural,full_multimodal
+B,87,2020-04-01,-0.04708199999999977,6,sarimax,full vs structural,structural,full_multimodal
+B,88,2020-05-01,0.07113900000000051,6,sarimax,full vs structural,structural,full_multimodal
+B,89,2020-06-01,0.23431166666666683,6,sarimax,full vs structural,structural,full_multimodal
+B,91,2020-08-01,-0.046828166666666636,6,sarimax,full vs structural,structural,full_multimodal
+B,92,2020-09-01,0.21038749999999995,6,sarimax,full vs structural,structural,full_multimodal
+B,93,2020-10-01,0.2227698333333333,6,sarimax,full vs structural,structural,full_multimodal
+B,94,2020-11-01,-0.09425966666666656,6,sarimax,full vs structural,structural,full_multimodal
+B,96,2021-01-01,-0.9422003333333334,6,sarimax,full vs structural,structural,full_multimodal
+B,97,2021-02-01,-1.3933734999999998,6,sarimax,full vs structural,structural,full_multimodal
+B,98,2021-03-01,-1.0942898333333335,6,sarimax,full vs structural,structural,full_multimodal
+B,99,2021-04-01,0.1493214999999999,6,sarimax,full vs structural,structural,full_multimodal
+B,101,2021-06-01,0.34101133333333333,6,sarimax,full vs structural,structural,full_multimodal
+B,102,2021-07-01,0.7368768333333334,6,sarimax,full vs structural,structural,full_multimodal
+B,103,2021-08-01,0.2893428333333334,6,sarimax,full vs structural,structural,full_multimodal
+B,104,2021-09-01,0.1265123333333333,6,sarimax,full vs structural,structural,full_multimodal
+B,106,2021-11-01,-0.9381038333333334,6,sarimax,full vs structural,structural,full_multimodal
+B,107,2021-12-01,-1.9015841666666669,6,sarimax,full vs structural,structural,full_multimodal
+B,108,2022-01-01,-2.078793166666667,6,sarimax,full vs structural,structural,full_multimodal
+B,109,2022-02-01,-2.131688,6,sarimax,full vs structural,structural,full_multimodal
+B,111,2022-04-01,-1.6981525,6,sarimax,full vs structural,structural,full_multimodal
+B,112,2022-05-01,-0.079131,6,sarimax,full vs structural,structural,full_multimodal
+B,113,2022-06-01,0.05631816666666665,6,sarimax,full vs structural,structural,full_multimodal
+B,114,2022-07-01,0.04607166666666667,6,sarimax,full vs structural,structural,full_multimodal
+B,116,2022-09-01,0.008986333333333313,6,sarimax,full vs structural,structural,full_multimodal
+B,117,2022-10-01,0.06391183333333333,6,sarimax,full vs structural,structural,full_multimodal
+B,118,2022-11-01,0.11307833333333334,6,sarimax,full vs structural,structural,full_multimodal
+B,119,2022-12-01,-0.014421999999999999,6,sarimax,full vs structural,structural,full_multimodal
+B,121,2023-02-01,-0.04264516666666668,6,sarimax,full vs structural,structural,full_multimodal
+B,122,2023-03-01,-0.2139953333333333,6,sarimax,full vs structural,structural,full_multimodal
+B,123,2023-04-01,-0.07403116666666672,6,sarimax,full vs structural,structural,full_multimodal
+B,124,2023-05-01,-0.22157000000000002,6,sarimax,full vs structural,structural,full_multimodal
+B,126,2023-07-01,-0.07743699999999999,6,sarimax,full vs structural,structural,full_multimodal
+B,127,2023-08-01,-0.05020949999999996,6,sarimax,full vs structural,structural,full_multimodal
+B,128,2023-09-01,0.06119366666666667,6,sarimax,full vs structural,structural,full_multimodal
+B,129,2023-10-01,0.039795833333333315,6,sarimax,full vs structural,structural,full_multimodal
+B,131,2023-12-01,0.005595000000000017,6,sarimax,full vs structural,structural,full_multimodal
+B,132,2024-01-01,0.05542833333333336,6,sarimax,full vs structural,structural,full_multimodal
+B,133,2024-02-01,0.06866633333333332,6,sarimax,full vs structural,structural,full_multimodal
+B,134,2024-03-01,-0.05335249999999997,6,sarimax,full vs structural,structural,full_multimodal
+B,136,2024-05-01,0.15064433333333335,6,sarimax,full vs structural,structural,full_multimodal
+B,137,2024-06-01,0.16490966666666665,6,sarimax,full vs structural,structural,full_multimodal
+B,138,2024-07-01,0.1882855,6,sarimax,full vs structural,structural,full_multimodal
+B,139,2024-08-01,0.15845683333333332,6,sarimax,full vs structural,structural,full_multimodal
+B,141,2024-10-01,0.09026933333333331,6,sarimax,full vs structural,structural,full_multimodal
+B,142,2024-11-01,-0.0800955,6,sarimax,full vs structural,structural,full_multimodal
+B,143,2024-12-01,-0.05772933333333333,6,sarimax,full vs structural,structural,full_multimodal
+B,144,2025-01-01,0.01992433333333335,6,sarimax,full vs structural,structural,full_multimodal
+B,146,2025-03-01,-0.1616805,6,sarimax,full vs structural,structural,full_multimodal
+B,147,2025-04-01,-0.09800316666666668,6,sarimax,full vs structural,structural,full_multimodal
+B,148,2025-05-01,0.24584766666666666,6,sarimax,full vs structural,structural,full_multimodal
+B,149,2025-06-01,0.33239083333333336,6,sarimax,full vs structural,structural,full_multimodal
+B,61,2018-02-01,0.02763016666666672,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,77,2019-06-01,-0.0025556666666666597,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,78,2019-07-01,-0.03642483333333338,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,79,2019-08-01,0.06547866666666669,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,81,2019-10-01,0.027903666666666705,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,82,2019-11-01,-0.010515666666666729,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,83,2019-12-01,0.0008993333333330485,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,84,2020-01-01,0.0022118333333331166,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,86,2020-03-01,-0.033176499999999866,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,87,2020-04-01,-0.08514133333333336,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,88,2020-05-01,0.03303649999999969,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,89,2020-06-01,0.15475466666666668,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,91,2020-08-01,-0.20944116666666676,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,92,2020-09-01,-0.29662700000000003,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,93,2020-10-01,-0.18405416666666655,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,94,2020-11-01,-0.2745134999999999,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,96,2021-01-01,-0.5074878333333334,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,97,2021-02-01,-0.3775156666666664,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,98,2021-03-01,0.00477233333333336,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,99,2021-04-01,-0.1259101666666668,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,101,2021-06-01,-0.22224333333333327,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,102,2021-07-01,-0.16620083333333338,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,103,2021-08-01,-0.318293,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,104,2021-09-01,-0.30293483333333343,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,106,2021-11-01,-0.040076166666666656,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,107,2021-12-01,-0.20061649999999998,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,108,2022-01-01,-0.038647333333333284,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,109,2022-02-01,-0.05141383333333336,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,111,2022-04-01,-0.11554900000000001,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,112,2022-05-01,-0.02917183333333335,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,113,2022-06-01,-0.07213266666666666,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,114,2022-07-01,-0.02905433333333331,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,116,2022-09-01,-0.017942666666666652,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,117,2022-10-01,0.010020333333333362,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,118,2022-11-01,0.06389816666666666,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,119,2022-12-01,0.006740333333333344,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,121,2023-02-01,0.049361499999999996,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,122,2023-03-01,-0.05702283333333329,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,123,2023-04-01,0.031793666666666644,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,124,2023-05-01,-0.04399716666666665,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,126,2023-07-01,-0.11622499999999998,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,127,2023-08-01,-0.00024666666666664044,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,128,2023-09-01,0.05608100000000001,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,129,2023-10-01,-0.0039154999999999884,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,131,2023-12-01,0.11960716666666667,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,132,2024-01-01,0.09591216666666667,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,133,2024-02-01,0.10829349999999999,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,134,2024-03-01,0.06718633333333339,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,136,2024-05-01,0.125389,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,137,2024-06-01,-0.0014010000000000227,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,138,2024-07-01,0.08023866666666662,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,139,2024-08-01,-0.23765666666666663,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,141,2024-10-01,-0.14690883333333335,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,142,2024-11-01,-0.279307,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,143,2024-12-01,0.03526883333333333,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,144,2025-01-01,0.017232000000000015,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,146,2025-03-01,-0.07603916666666664,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,147,2025-04-01,-0.1007735,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,148,2025-05-01,0.1733543333333333,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,149,2025-06-01,0.19508,6,sarimax,news incremental given GT,structural_gt,full_multimodal
+B,61,2018-02-01,0.5196475,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,76,2019-05-01,0.5505665,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,77,2019-06-01,0.22854016666666668,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,78,2019-07-01,-0.19632833333333333,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,79,2019-08-01,-0.32236133333333333,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,81,2019-10-01,-0.02412216666666664,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,82,2019-11-01,0.006944333333333534,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,83,2019-12-01,0.08469449999999958,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,84,2020-01-01,0.08547633333333322,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,86,2020-03-01,0.09681783333333331,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,87,2020-04-01,0.06822183333333316,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,88,2020-05-01,0.055318333333333726,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,89,2020-06-01,0.037447333333333756,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,91,2020-08-01,0.29582766666666654,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,92,2020-09-01,0.4888969999999999,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,93,2020-10-01,0.3473936666666666,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,94,2020-11-01,0.16698950000000035,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,96,2021-01-01,-0.7079788333333333,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,97,2021-02-01,-1.0115403333333333,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,98,2021-03-01,-0.9000345,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,99,2021-04-01,0.45074716666666653,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,101,2021-06-01,0.3717038333333333,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,102,2021-07-01,0.7619043333333334,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,103,2021-08-01,0.307239,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,104,2021-09-01,0.16211716666666667,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,106,2021-11-01,-0.8364966666666668,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,107,2021-12-01,-1.8032476666666666,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,108,2022-01-01,-1.9544373333333331,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,109,2022-02-01,-1.9970923333333335,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,111,2022-04-01,0.07838083333333333,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,112,2022-05-01,-0.040362,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,113,2022-06-01,-0.040691500000000026,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,114,2022-07-01,-0.03641266666666665,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,116,2022-09-01,0.025744000000000017,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,117,2022-10-01,0.017752666666666656,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,118,2022-11-01,0.019576499999999997,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,119,2022-12-01,-0.027617000000000003,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,121,2023-02-01,-0.10237133333333337,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,122,2023-03-01,-0.019032499999999963,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,123,2023-04-01,-0.07971833333333335,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,124,2023-05-01,-0.0446243333333333,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,126,2023-07-01,0.06963400000000003,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,127,2023-08-01,-0.24175966666666662,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,128,2023-09-01,-0.14881066666666667,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,129,2023-10-01,0.039477166666666653,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,131,2023-12-01,-0.013650999999999996,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,132,2024-01-01,-0.040122166666666674,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,133,2024-02-01,-0.05814300000000001,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,134,2024-03-01,-0.055183333333333334,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,136,2024-05-01,-0.014176833333333314,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,137,2024-06-01,0.08303716666666663,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,138,2024-07-01,0.02373666666666664,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,139,2024-08-01,0.08213283333333332,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,141,2024-10-01,0.10651133333333333,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,142,2024-11-01,0.10446250000000001,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,143,2024-12-01,-0.09715133333333331,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,144,2025-01-01,-0.023404666666666674,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,146,2025-03-01,-0.06870316666666668,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,147,2025-04-01,0.015272000000000003,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,148,2025-05-01,0.027153999999999973,6,sarimax,GT incremental given news,structural_news,full_multimodal
+B,149,2025-06-01,0.07013716666666668,6,sarimax,GT incremental given news,structural_news,full_multimodal

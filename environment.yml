@@ -1,0 +1,66 @@
+# Best-effort dependency specification for thesis reproduction.
+# Exact versions were not pinned in the original repository.
+# You may need to adjust versions, especially for torch, lightning, and pytorch-forecasting.
+name: thesis-retail-forecasting
+channels:
+  - conda-forge
+dependencies:
+  # Python 3.10 is a conservative choice for pytorch-forecasting/lightning compatibility.
+  - python=3.10
+  - pip
+
+  # API client and crawling
+  - requests
+  - pydantic
+  - python-dotenv
+  - duckdb
+  - tenacity
+
+  # Core data/science
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - statsmodels
+  - joblib
+  - pyyaml
+  - pyarrow
+  - python-dateutil
+  - tqdm
+
+  # Modeling/deep learning available from conda-forge
+  - lightgbm
+  - optuna
+  - shap
+  - wandb
+
+  # NLP/news/sentiment
+  - transformers
+  - sentencepiece
+  - urllib3
+
+  # Notebooks/visualization
+  - matplotlib
+  - seaborn
+  - openpyxl
+  - xlrd
+  - jupyter
+  - ipykernel
+  - ipython
+
+  # Testing
+  - pytest
+  - hypothesis
+
+  # Packages that are commonly more reliable or only available via pip.
+  - pip:
+      - -e .
+      - torch
+      - lightning
+      - torchmetrics
+      - pytorch-forecasting
+      - sentence-transformers
+      - langdetect
+      - pytrends
+      - pyaxis
+      - schemathesis
